@@ -10,7 +10,9 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="/share.jpg">
 <meta name="theme-color" content="#0B0A09">
-<link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-rm-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icon-rm-16.png">
+<link rel="apple-touch-icon" href="/icon-rm-180.png">
 <script src="/tracking.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -325,14 +327,49 @@ footer{border-top:1px solid var(--line);padding:64px 0 120px;font-size:14px;colo
 .hero{background:radial-gradient(900px 520px at 85% 20%,oklch(38% .14 22 / .55),transparent 70%),radial-gradient(800px 480px at 0% 100%,oklch(30% .07 165 / .6),transparent 70%),var(--bg)}
 .final{background:radial-gradient(800px 420px at 50% 0%,oklch(36% .14 22 / .55),transparent 70%),radial-gradient(700px 360px at 50% 100%,oklch(28% .07 165 / .5),transparent 70%),var(--bg)}
 .cmp .col.hot{border-color:rgba(227,197,138,.55);box-shadow:0 30px 70px -40px rgba(227,197,138,.4)}
+
+/* título grande no topo */
+.mega{grid-column:1/-1;font:900 clamp(40px,9.2vw,128px)/.95 'Archivo','Inter',sans-serif;letter-spacing:-.035em;text-transform:uppercase;text-align:center;color:var(--text);margin:0 0 clamp(8px,2vw,24px);text-wrap:balance}
+.mega span{color:var(--gold)}
+@media(min-width:901px){.hero-grid{row-gap:0}}
+@media(max-width:900px){.hero{padding-top:120px}.hero-grid{row-gap:6px}.mega{order:-2;margin-bottom:18px}}
+
+/* foto do hero sem moldura: dissolve-se no fundo */
+.hero .photo{padding:0;background:none;border:0;border-radius:0}
+.hero .photo::before,.hero .sweep{display:none}
+.hero .pimg{border-radius:0;overflow:visible;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 24%,#000 62%,transparent 98%),linear-gradient(to right,transparent 0,#000 28%,#000 72%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,transparent 0,#000 24%,#000 62%,transparent 98%),linear-gradient(to right,transparent 0,#000 28%,#000 72%,transparent 100%);mask-composite:intersect}
+.hero .photo img{border-radius:0}
+
+/* logo RM */
+.brand{display:inline-flex;align-items:center}
+.brand img{height:42px;width:auto}
+.brand.big img{height:62px}
+.nav img{height:42px}
+.foot img{height:auto}
+
+/* abertura com o logo */
+.intro{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;pointer-events:none;animation:introGone 0s linear 2.5s forwards}
+.intro::before,.intro::after{content:"";position:absolute;left:0;right:0;background:#0B0A09;will-change:transform}
+.intro::before{top:0;height:50.5%;animation:introUp .85s cubic-bezier(.76,0,.24,1) 1.65s forwards}
+.intro::after{bottom:0;height:50.5%;animation:introDown .85s cubic-bezier(.76,0,.24,1) 1.65s forwards}
+.intro img{position:relative;z-index:1;width:clamp(78px,16vw,116px);height:auto;clip-path:inset(100% 0 0 0);transform:translateY(14px) scale(.96);animation:introLogo 1s cubic-bezier(.22,1,.36,1) .25s forwards,introLogoOut .4s ease 1.45s forwards}
+.intro i{position:absolute;z-index:1;left:50%;top:calc(50% + clamp(62px,11vw,84px));width:0;height:1px;background:#E3C58A;transform:translateX(-50%);animation:introLine .9s cubic-bezier(.22,1,.36,1) .7s forwards,introLogoOut .3s ease 1.45s forwards}
+@keyframes introLogo{to{clip-path:inset(0 0 0 0);transform:none}}
+@keyframes introLine{to{width:clamp(56px,10vw,92px)}}
+@keyframes introLogoOut{to{opacity:0;transform:translateY(-6px)}}
+@keyframes introUp{to{transform:translateY(-101%)}}
+@keyframes introDown{to{transform:translateY(101%)}}
+@keyframes introGone{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.intro{display:none}}
 </style>
 </head>
 <body>
+<div class="intro" aria-hidden="true"><img src="/logo-rm-claro.png" alt="" width="116" height="144"><i></i></div>
 
 <div class="bar"><span>Último curso do ano começa em <b data-bar>--</b></span><span class="sep hide-m">|</span><span class="hide-m">Apenas 6 vagas</span></div>
 <header id="hd">
   <div class="wrap nav">
-    <a href="/" aria-label="Academy Rafa Mendonça"><img src="/logo-rafaela.png" alt="Rafaela Mendonça" width="120" height="34"></a>
+    <a href="/" class="brand" aria-label="Academy Rafa Mendonça"><img src="/logo-rm-claro.png" alt="RM" width="32" height="40"></a>
     <a class="btn sm" href="#" data-wa>Reserve a sua vaga</a>
   </div>
 </header>
@@ -341,6 +378,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 120px;font-size:14px;colo
 <!-- HERO -->
 <section class="hero">
   <div class="wrap hero-grid">
+    <p class="mega" aria-hidden="true">Último curso <span>do ano</span></p>
     <div>
       <span class="tag"><i></i>Edição de Natal · último curso do ano</span>
       <h1><span class="ln">Domine <em>manicure,</em></span><span class="ln"><em>gel e acrílico</em></span><span class="ln">em 2 dias.</span></h1>
@@ -548,7 +586,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 120px;font-size:14px;colo
   <div class="wrap">
     <div class="ft-top">
       <div class="ft-brand">
-        <img src="/logo-rafaela.png" alt="Rafaela Mendonça" width="150" height="43">
+        <a href="/" class="brand big" aria-label="Academy Rafa Mendonça"><img src="/logo-rm-claro.png" alt="RM" width="48" height="60"></a>
         <p>Formações presenciais de unhas em Lisboa, com acompanhamento e certificado da Academy Rafa Mendonça.</p>
       </div>
       <div class="ft-col"><h4>Último curso do ano</h4><p>3 formações por 247€</p><p>7 e 8 de dezembro de 2026</p><p>Apenas 6 vagas</p></div>
