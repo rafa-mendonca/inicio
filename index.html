@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="Academy Rafa Mendonça — Formação em Manicure · Lisboa">
 <meta name="twitter:description" content="O Método Rafa Mendonça: cursos presenciais, imersão em Lisboa e curso online por 17€.">
 <meta name="twitter:image" content="https://academyrafamendonca.com/share.jpg">
-<meta name="theme-color" content="#4F131B">
+<meta name="theme-color" content="#0B0A09">
 <link rel="icon" type="image/png" sizes="32x32" href="icon-rm-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="icon-rm-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-rm-180.png">
@@ -455,6 +455,33 @@ h2{font-size:clamp(32px,4.6vw,56px)}
 .nav ul a{text-transform:none;letter-spacing:.02em;font-size:15px}
 .card .num,.prog .p span{display:none}
 .card .vis::after{background:linear-gradient(180deg,transparent 55%,rgba(58,14,20,.55))}
+
+/* ===== preto + bordô (como a página da Rafa) ===== */
+:root{--bg:#0B0A09;--surface:#151110;--surface2:#1C1514;--line:rgba(241,236,230,.14)}
+body,section{background:var(--bg)}
+header.solid{background:rgba(11,10,9,.92)}
+.hero{background:radial-gradient(900px 640px at 78% 38%,rgba(122,31,44,.75),transparent 68%),radial-gradient(600px 400px at 0% 100%,rgba(79,19,27,.55),transparent 70%),var(--bg)}
+.hero::before{display:none}
+.who,.metodo{background:radial-gradient(800px 420px at 100% 0%,rgba(79,19,27,.55),transparent 70%),#0F0C0B}
+.academy{background:var(--bg)}
+.final{background:radial-gradient(900px 500px at 50% 0%,rgba(122,31,44,.7),transparent 70%),var(--bg)}
+footer{background:#070606;border-top:1px solid var(--line)}
+.combo-sec{background:radial-gradient(900px 520px at 50% -5%,rgba(220,199,163,.2),transparent 70%),linear-gradient(180deg,#4F131B,#3A0E14);border-bottom:1px solid rgba(220,199,163,.4)}
+.ticker{background:#4F131B;color:#F1ECE6;border-block:1px solid rgba(220,199,163,.4)}
+.ticker-t span::after{background:var(--gold)}
+.facts div,.list li,.rev,.ment li,.two .box,.acad-cards div,.prog .p,.on-card{background:rgba(79,19,27,.28);border-color:rgba(241,236,230,.14)}
+.photo{background:rgba(79,19,27,.3);border-color:rgba(241,236,230,.22)}
+.who .photo{background:rgba(79,19,27,.3)}
+.hero .photo{background:none;border:0}
+.gbadge{background:rgba(11,10,9,.55);border-color:rgba(241,236,230,.3)}
+.livebadge{background:rgba(11,10,9,.65)}
+.stamp{background:#4F131B}
+.list svg{background:#7A1F2C;stroke:#F1ECE6}
+.on-img .promo{border-color:#0B0A09}
+.exit{background:rgba(0,0,0,.75)}
+.exit-box{background:linear-gradient(180deg,#4F131B,#2A0A0F)}
+.hero .pimg::after{background:linear-gradient(180deg,rgba(11,10,9,.5),rgba(11,10,9,0) 30%,rgba(11,10,9,0) 62%,rgba(11,10,9,.85));mix-blend-mode:normal}
+@media(max-width:900px){.hero{background:radial-gradient(500px 420px at 50% 22%,rgba(122,31,44,.7),transparent 70%),var(--bg)}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
