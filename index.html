@@ -235,7 +235,7 @@ details p{color:var(--muted);margin-top:12px;max-width:70ch}
 footer{background:var(--bord);color:var(--on-d-m);padding:64px 0 110px;font-size:15px}
 .ft-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid var(--line-d)}
 .ft-brand{display:flex;flex-direction:column;gap:16px}
-.ft-brand img{height:56px;width:auto}
+.ft-brand img{height:56px;width:auto;align-self:flex-start;object-fit:contain;flex:none}
 .ft-brand p{max-width:34ch}
 .ft-col h4{font:500 12px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--on-d);margin-bottom:16px}
 .ft-col p{margin-bottom:8px}
@@ -482,6 +482,8 @@ footer{background:#070606;border-top:1px solid var(--line)}
 .exit-box{background:linear-gradient(180deg,#4F131B,#2A0A0F)}
 .hero .pimg::after{background:linear-gradient(180deg,rgba(11,10,9,.5),rgba(11,10,9,0) 30%,rgba(11,10,9,0) 62%,rgba(11,10,9,.85));mix-blend-mode:normal}
 @media(max-width:900px){.hero{background:radial-gradient(500px 420px at 50% 22%,rgba(122,31,44,.7),transparent 70%),var(--bg)}}
+.gb-top{font-size:14px;font-weight:600;color:var(--text)}.gb-num b{font-size:60px;font-weight:800;font-variant-numeric:tabular-nums;min-width:2.2ch}
+@media(min-width:901px){.hero .pimg{-webkit-mask-image:radial-gradient(ellipse 46% 56% at 50% 44%,#000 55%,rgba(0,0,0,.6) 78%,transparent 100%);mask-image:radial-gradient(ellipse 46% 56% at 50% 44%,#000 55%,rgba(0,0,0,.6) 78%,transparent 100%);-webkit-mask-composite:source-over;mask-composite:add}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -529,7 +531,7 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
     </div>
     <div class="photo">
       <div class="pimg"><img src="hero.jpg" alt="Rafa Mendonça, instrutora da Academy Rafa Mendonça" width="1300" height="1611" fetchpriority="high"><i class="sweep"></i></div>
-      <div class="gbadge"><div class="gb-top"><span class="gb-dot"></span>Academy Rafa Mendonça</div><div class="gb-metodo">Método<br>Rafa Mendonça</div><div class="gb-bar"><i></i></div></div>
+      <div class="gbadge"><div class="gb-top"><span class="gb-dot"></span>Método Rafa Mendonça</div><div class="gb-num"><b data-count-up="144">0</b><span>alunas<br>formadas</span></div><div class="gb-bar"><i></i></div></div>
     </div>
   </div>
 </section>
