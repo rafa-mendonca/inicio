@@ -379,6 +379,17 @@ footer{background:var(--bg);border-top:1px solid var(--line)}
 @media(max-width:900px){.hero h1{font-size:clamp(34px,9vw,48px)}}
 .hero h1 .ln{white-space:normal;overflow:visible}
 .hero h1 .ln>span{padding-bottom:.08em}
+
+/* foto da Rafa dentro do hero, sem caixa */
+.hero .photo{padding:0;background:none;border:0;border-radius:0;overflow:visible}
+.hero .photo::before,.hero .sweep{display:none}
+.hero .pimg{border-radius:0;overflow:visible;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 66%,transparent 99%),linear-gradient(to right,transparent 0,#000 30%,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 66%,transparent 99%),linear-gradient(to right,transparent 0,#000 30%,#000 80%,transparent 100%);mask-composite:intersect}
+.hero .photo img{border-radius:0;aspect-ratio:4/5;object-position:50% 12%}
+.hero .gbadge{left:4%;bottom:12%}
+@media(min-width:901px){.hero .photo{margin-right:-40px;transform:scale(1.08);transform-origin:60% 40%}}
+@media(max-width:900px){.hero .photo{max-width:none}.hero .photo img{aspect-ratio:4/4.6}.hero .pimg{-webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);mask-image:linear-gradient(to bottom,#000 55%,transparent 100%)}.hero .gbadge{left:12px;bottom:8%}}
+.gb-metodo{font:italic 500 30px/1.05 var(--serif);margin:12px 0 14px;letter-spacing:-.01em}
+@media(max-width:900px){.gb-metodo{font-size:24px}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -425,7 +436,7 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
     </div>
     <div class="photo">
       <div class="pimg"><img src="hero.jpg" alt="Rafa Mendonça, instrutora da Academy Rafa Mendonça" width="1300" height="1611" fetchpriority="high"><i class="sweep"></i></div>
-      <div class="gbadge"><div class="gb-top"><span class="gb-dot"></span>Academy Rafa Mendonça</div><div class="gb-num"><b data-count-up="144">144</b><span>alunas<br>formadas</span></div><div class="gb-bar"><i></i></div></div>
+      <div class="gbadge"><div class="gb-top"><span class="gb-dot"></span>Academy Rafa Mendonça</div><div class="gb-metodo">Método<br>Rafa Mendonça</div><div class="gb-bar"><i></i></div></div>
     </div>
   </div>
 </section>
