@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="Academy Rafa Mendonça — Formação em Manicure · Lisboa">
 <meta name="twitter:description" content="O Método Rafa Mendonça: cursos presenciais, imersão em Lisboa e curso online por 17€.">
 <meta name="twitter:image" content="https://academyrafamendonca.com/share.jpg">
-<meta name="theme-color" content="#0B0A09">
+<meta name="theme-color" content="#F1ECE6">
 <link rel="icon" type="image/png" sizes="32x32" href="icon-rm-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="icon-rm-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-rm-180.png">
@@ -31,740 +31,271 @@
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0B0A09;
-  --rose:#F2A0AC;
-  --surface:#161311;
-  --surface2:#1E1A17;
-  --line:rgba(245,242,237,.10);
-  --text:#F5F2ED;
-  --muted:#D2CBC1;
-  --red:#E8232E;
-  --red-deep:#A6212B;
-  --wa:#25D366;
-  --wa-dark:#1EBE5A;
+  --cream:#F1ECE6;--bord:#4F131B;--bord-d:#3A0E14;
+  --bg:#F1ECE6;--surface:#E9E1D7;--surface2:#F7F3EE;
+  --text:#4F131B;--muted:rgba(79,19,27,.74);--line:rgba(79,19,27,.14);
+  --on-d:#F1ECE6;--on-d-m:rgba(241,236,230,.78);--line-d:rgba(241,236,230,.2);
+  --r-out:28px;--pad:6px;--r-in:calc(var(--r-out) - var(--pad));
+  --serif:'Bodoni Moda','Didot',Georgia,serif;--sans:'Jost',system-ui,sans-serif;
 }
-*{margin:0;padding:0;box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-  background:var(--bg);color:var(--text);
-  font-family:'Jost',sans-serif;font-size:16.5px;line-height:1.7;
-  -webkit-font-smoothing:antialiased;overflow-x:hidden;
-}
-h1,h2,h3{font-family:'Jost',sans-serif;letter-spacing:-.02em}
-img{max-width:100%;display:block}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.label{
-  font-family:'Jost',sans-serif;font-weight:600;font-size:.72rem;
-  text-transform:uppercase;letter-spacing:.3em;color:var(--red);
-  display:inline-flex;align-items:center;gap:12px;
-}
-.label::before{content:"";width:28px;height:2px;background:var(--red)}
-.btn{
-  display:inline-flex;align-items:center;gap:10px;
-  font-family:'Jost',sans-serif;font-weight:700;font-size:.82rem;
-  text-transform:uppercase;letter-spacing:.12em;
-  padding:17px 34px;border-radius:999px;transition:all .25s ease;cursor:pointer;
-  border:1px solid transparent;
-}
-.btn .arr{transition:transform .25s ease}
-.btn:hover .arr{transform:translateX(4px)}
-.btn-red{background:var(--red);color:#fff}
-.btn-red:hover{background:#fff;color:var(--bg)}
-.btn-ghost{border-color:rgba(245,242,237,.28);color:var(--text)}
-.btn-ghost:hover{border-color:var(--red);color:var(--red)}
-.btn-wa{background:var(--wa);color:#fff}
-.btn-wa::before{content:"";width:17px;height:17px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-1.7-.9-2.9-1.6-4-3.5-.3-.5.3-.5.8-1.5.1-.2 0-.3 0-.5s-.6-1.5-.9-2.1c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9 1-.9 2.3-.9 2.5s0 2 1.4 3.9c1.9 2.7 3.4 3.3 4.5 3.7.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.2-1.3c1.4.8 3 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-1.7-.9-2.9-1.6-4-3.5-.3-.5.3-.5.8-1.5.1-.2 0-.3 0-.5s-.6-1.5-.9-2.1c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9 1-.9 2.3-.9 2.5s0 2 1.4 3.9c1.9 2.7 3.4 3.3 4.5 3.7.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.2-1.3c1.4.8 3 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z'/%3E%3C/svg%3E") center/contain no-repeat;flex:0 0 auto}
-.btn-wa:hover{background:var(--wa-dark);color:#fff}
-a:focus-visible,.btn:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;line-height:1.08}
+h1 em,h2 em,h3 em,.em{font-style:italic}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:clamp(64px,9vw,112px) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font:500 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--bord)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--bord)}
+h2{font-size:clamp(32px,4.6vw,54px);margin:16px 0 18px}
+.lead{color:var(--muted);font-size:clamp(17px,1.6vw,19px);max-width:58ch}
 
-.topbar{
-  display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;
-  background:var(--red);color:#fff;text-decoration:none;
-  padding:11px 20px;font-size:.9rem;position:relative;z-index:70;
-  transition:background .25s ease;
-}
-.topbar:hover{background:var(--red-deep)}
-.topbar .tb-pill{
-  background:#fff;color:var(--red);border-radius:999px;
-  font-family:'Jost',sans-serif;font-weight:800;font-size:.62rem;
-  text-transform:uppercase;letter-spacing:.14em;padding:4px 11px;
-}
-.topbar .tb-text{font-weight:500}
-.topbar .tb-text strong{font-family:'Jost',sans-serif;font-weight:800}
-.topbar .tb-cta{
-  font-family:'Jost',sans-serif;font-weight:700;font-size:.78rem;
-  text-transform:uppercase;letter-spacing:.1em;
-  border-bottom:2px solid rgba(255,255,255,.6);padding-bottom:1px;
-  display:inline-flex;align-items:center;gap:7px;
-}
-.topbar .tb-cta .arr{transition:transform .25s ease}
-.topbar:hover .tb-cta .arr{transform:translateX(4px)}
-@media(max-width:640px){
-  .topbar{font-size:.8rem;padding:9px 16px;gap:10px}
-  .topbar .tb-cta{width:100%;justify-content:center;border-bottom:none;
-    background:rgba(255,255,255,.15);border-radius:999px;padding:7px 0;margin-top:2px}
-}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(241,236,230,.9);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.brand{display:inline-flex;align-items:center;gap:12px}
+.brand img{height:42px;width:auto}
+.wordmark{font:500 11px/1.25 var(--sans);letter-spacing:.24em;text-transform:uppercase}
+.nav ul{display:flex;gap:28px;list-style:none;font:500 12.5px var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.nav ul a{opacity:.8;transition:opacity .2s}.nav ul a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:500 13px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:18px 30px;border-radius:999px;background:var(--bord);color:var(--cream);border:1px solid var(--bord);cursor:pointer;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px -14px rgba(79,19,27,.7)}
+.btn.sm{padding:13px 22px;font-size:12px}
+.btn.big{padding:22px 40px;font-size:13.5px}
+.btn.ghost{background:transparent;color:var(--bord)}
+.btn.ghost:hover{background:var(--bord);color:var(--cream)}
+.btn.inv{background:var(--cream);color:var(--bord);border-color:var(--cream)}
+.btn.inv:hover{background:#fff;box-shadow:0 16px 34px -14px rgba(0,0,0,.5)}
+.btn .arr{transition:transform .2s}.btn:hover .arr{transform:translateX(4px)}
 
-/* ---------- header ---------- */
-header{
-  position:sticky;top:0;z-index:60;
-  background:rgba(11,10,9,.82);backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line);
-}
-.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
-.brand{display:flex;align-items:center;gap:14px}
-.brand img{height:46px;width:46px;object-fit:cover;border-radius:10px}
-.brand span{font-family:'Jost',sans-serif;font-weight:800;font-size:.95rem;letter-spacing:-.01em;line-height:1.1}
-.brand small{display:block;font-weight:500;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
-.nav ul{display:flex;gap:32px;list-style:none}
-.nav ul a{
-  font-family:'Jost',sans-serif;font-weight:600;font-size:.74rem;
-  text-transform:uppercase;letter-spacing:.14em;color:var(--muted);
-  transition:color .2s;
-}
-.nav ul a:hover{color:var(--text)}
-.nav .btn{padding:12px 24px}
-@media(max-width:900px){.nav ul{display:none}}
+/* hero */
+.hero{min-height:100dvh;padding:120px 0 80px;display:flex;align-items:center;position:relative;overflow:hidden;
+  background:radial-gradient(800px 520px at 88% 18%,rgba(79,19,27,.12),transparent 70%),radial-gradient(600px 400px at 0% 100%,rgba(79,19,27,.07),transparent 70%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,72px);align-items:center;width:min(1120px,100% - 40px);margin-inline:auto}
+.hero h1{font-size:clamp(34px,4.5vw,62px);margin:0 0 24px}
+.hero h1 .ln{display:block;white-space:nowrap}
+.hero .lead{font-size:clamp(17px,1.7vw,20px)}
+.hero .mono{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+.hero .mono i{width:46px;height:1px;background:var(--bord)}
 
-/* ---------- hero ---------- */
-.hero{position:relative;min-height:80vh;display:flex;align-items:center;overflow:hidden}
-.hero-bg{
-  position:absolute;top:0;right:0;bottom:0;width:52%;
-  background:url("hero.jpg") center 16%/cover no-repeat;
-}
-.hero-bg::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(90deg,var(--bg) 0%,rgba(11,10,9,.72) 30%,rgba(11,10,9,0) 66%),
-             linear-gradient(0deg,var(--bg) 1%,transparent 30%),
-             linear-gradient(180deg,var(--bg) 0%,transparent 18%);
-}
-.hero .wrap{position:relative;z-index:2;padding-top:56px;padding-bottom:72px}
-.hero-text{max-width:56%}
-.hero::before{content:"";position:absolute;left:-160px;top:-40px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(242,160,172,.10),transparent 65%);pointer-events:none;z-index:1}
-.hero-text h1{
-  font-size:clamp(2.5rem,5.4vw,4.6rem);font-weight:900;line-height:.98;
-  letter-spacing:-.035em;margin:0 0 14px;max-width:13ch;text-transform:uppercase;
-}
-.hero-text h1 .red{color:var(--red)}
-.hero p.lead{font-size:1.1rem;color:var(--muted);max-width:44ch;margin:0 0 34px}
-.hero-cta{display:flex;gap:16px;flex-wrap:wrap}
-.hero-proof{display:flex;gap:40px;margin-top:48px;flex-wrap:wrap}
-.hero-proof div strong{
-  font-family:'Jost',sans-serif;font-weight:800;font-size:1.9rem;display:block;line-height:1;
-}
-.hero-proof div span{font-size:.7rem;text-transform:uppercase;letter-spacing:.2em;color:var(--muted)}
-@media(max-width:900px){
-  .hero{min-height:auto}
-  .hero-text{max-width:100%}
-  .hero-bg{width:100%;opacity:.26}
-  .hero-bg::after{background:linear-gradient(0deg,var(--bg) 6%,rgba(11,10,9,.5))}
-}
-.marquee{
-  background:var(--red);color:#fff;overflow:hidden;padding:16px 0;
-  border-top:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2);
-}
-.marquee-track{
-  display:flex;gap:0;white-space:nowrap;width:max-content;
-  animation:scroll 26s linear infinite;
-}
-.marquee span{
-  font-family:'Jost',sans-serif;font-weight:800;font-size:.92rem;
-  text-transform:uppercase;letter-spacing:.22em;padding:0 28px;
-  display:inline-flex;align-items:center;gap:28px;
-}
-.marquee span::after{content:"";width:44px;height:1px;background:rgba(255,255,255,.55)}
-@keyframes scroll{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+.photo{position:relative;border-radius:var(--r-out);padding:var(--pad);background:var(--surface);border:1px solid var(--line)}
+.photo img{border-radius:var(--r-in);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.pimg{position:relative;overflow:hidden;border-radius:var(--r-in)}
+.pimg img{border-radius:0;transform-origin:60% 30%;animation:kb 16s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08) translate(-1.5%,1%)}}
+.sweep{position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.22) 50%,transparent 60%);transform:translateX(-120%);animation:swp 6s ease-in-out 1.2s infinite;pointer-events:none}
+@keyframes swp{0%{transform:translateX(-120%)}35%,100%{transform:translateX(120%)}}
+.photo::before{content:"";position:absolute;inset:-1px;border-radius:var(--r-out);padding:1.5px;background:conic-gradient(from var(--a,0deg),transparent 0 60%,rgba(79,19,27,.55) 80%,transparent 95%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:ring 7s linear infinite;pointer-events:none}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes ring{to{--a:360deg}}
+.gbadge{position:absolute;left:-26px;bottom:42px;min-width:230px;padding:18px 20px 16px;border-radius:22px;background:rgba(58,14,20,.62);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border:1px solid rgba(241,236,230,.24);color:var(--on-d);box-shadow:0 30px 60px -24px rgba(58,14,20,.7);animation:gfloat 5s ease-in-out infinite}
+@keyframes gfloat{50%{transform:translateY(-9px)}}
+.gb-top{display:flex;align-items:center;gap:9px;font:500 10.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--on-d-m)}
+.gb-dot{width:7px;height:7px;border-radius:50%;background:var(--cream);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(241,236,230,.7)}100%{box-shadow:0 0 0 12px rgba(241,236,230,0)}}
+.gb-num{display:flex;align-items:flex-end;gap:12px;margin:10px 0 12px}
+.gb-num b{font:500 56px/.85 var(--serif);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.gb-num span{font:400 13px/1.25 var(--sans);color:var(--on-d-m)}
+.gb-bar{height:2px;border-radius:2px;background:rgba(241,236,230,.2);overflow:hidden}
+.gb-bar i{display:block;height:100%;width:100%;background:var(--cream);transform-origin:left;animation:fill 3.6s ease-out infinite}
+@keyframes fill{0%{transform:scaleX(0)}70%,100%{transform:scaleX(1)}}
 
-/* ---------- método ---------- */
-.metodo{padding:76px 0}
-.metodo .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
-.metodo h2{font-size:clamp(2rem,4.4vw,3.4rem);font-weight:800;line-height:1.04;margin:22px 0 24px;letter-spacing:-.03em}
-.metodo p{color:var(--muted);margin-bottom:18px}
-.pilares{margin-top:40px;display:grid;gap:0;border-top:1px solid var(--line)}
-.pilar{
-  display:grid;grid-template-columns:64px 1fr;gap:20px;
-  padding:26px 0;border-bottom:1px solid var(--line);align-items:start;
-}
-.pilar .n{
-  font-family:'Jost',sans-serif;font-weight:800;font-size:1.5rem;color:var(--red);
-}
-.pilar h3{font-size:1.08rem;font-weight:700;margin-bottom:6px}
-.pilar p{font-size:.92rem;margin:0}
-.metodo-photo{position:relative}
-.metodo-photo img{border-radius:22px;width:100%;aspect-ratio:4/5;object-fit:cover}
-.metodo-photo::after{
-  content:"";position:absolute;inset:0;border-radius:22px;
-  border:1px solid rgba(245,242,237,.14);pointer-events:none;
-}
-.metodo-tag{
-  position:absolute;left:24px;bottom:24px;background:rgba(11,10,9,.85);
-  backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:12px;
-  padding:14px 20px;font-family:'Jost',sans-serif;font-weight:700;font-size:.8rem;
-  text-transform:uppercase;letter-spacing:.12em;
-}
-.metodo-tag em{color:var(--red);font-style:normal}
-@media(max-width:900px){.metodo .wrap{grid-template-columns:1fr;gap:48px}}
+/* proof */
+.proof{padding:0}
+.proof-in{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+.proof-in div{padding:32px 18px;text-align:center;border-left:1px solid var(--line)}
+.proof-in div:first-child{border-left:0}
+.proof b{display:block;font:500 clamp(30px,3.8vw,46px)/1 var(--serif);font-variant-numeric:tabular-nums}
+.proof span{font:500 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 
-/* ---------- banner foto larga ---------- */
-.banner{position:relative;height:340px;overflow:hidden}
-.banner img{width:100%;height:100%;object-fit:cover}
-.banner::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(0deg,var(--bg) 0%,transparent 35%,transparent 65%,var(--bg) 100%);
-}
-.banner .caption{
-  position:absolute;left:50%;bottom:30px;transform:translateX(-50%);z-index:2;
-  font-family:'Jost',sans-serif;font-weight:700;font-size:.72rem;
-  text-transform:uppercase;letter-spacing:.3em;color:#fff;
-  background:rgba(11,10,9,.6);padding:10px 22px;border-radius:999px;border:1px solid var(--line);
-  white-space:nowrap;
-}
-@media(max-width:640px){.banner{height:220px}}
+/* split / list / facts */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.who{background:var(--surface)}
+.who .photo{background:var(--surface2)}
+.photo.b img{aspect-ratio:4/5;object-position:50% 30%}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.facts div{padding:16px 22px;border-radius:18px;background:var(--surface2);border:1px solid var(--line);min-width:120px}
+.facts b{display:block;font:500 30px/1 var(--serif)}
+.facts span{font:500 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.sig{margin-top:24px;font:italic 500 26px var(--serif)}
+.sig span{display:block;font:500 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;font-style:normal;color:var(--muted);margin-top:4px}
+.list{list-style:none;margin-top:28px;display:grid;gap:14px}
+.list li{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start;padding:18px;border-radius:20px;background:var(--surface2);border:1px solid var(--line)}
+.list svg{width:34px;height:34px;padding:8px;border-radius:50%;background:var(--bord);stroke:var(--cream);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.list b{display:block;font:500 18px var(--serif)}
+.list span{font-size:15.5px;color:var(--muted)}
 
-/* ---------- imersão ---------- */
-.imersao{padding:76px 0}
-.imersao .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
-.imersao-photo{position:relative}
-.imersao-photo img{border-radius:22px;width:100%;aspect-ratio:4/5;object-fit:cover}
-.imersao-photo .live{color:#fff;
-  position:absolute;top:22px;left:22px;display:inline-flex;align-items:center;gap:9px;
-  background:rgba(11,10,9,.85);backdrop-filter:blur(6px);
-  border:1px solid var(--line);border-radius:999px;padding:10px 18px;
-  font-family:'Jost',sans-serif;font-weight:700;font-size:.7rem;
-  text-transform:uppercase;letter-spacing:.2em;
-}
-.imersao-photo .live i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 1.8s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
-.imersao h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;line-height:1.05;margin:22px 0 20px;letter-spacing:-.03em}
-.imersao > .wrap p{color:var(--muted)}
-.imersao ul{list-style:none;margin:32px 0 40px;border-top:1px solid var(--line)}
-.imersao li{
-  padding:16px 0 16px 34px;border-bottom:1px solid var(--line);
-  position:relative;font-size:.98rem;
-}
-.imersao li::before{
-  content:"→";position:absolute;left:0;color:var(--red);
-  font-family:'Jost',sans-serif;font-weight:800;
-}
-@media(max-width:900px){
-  .imersao .wrap{grid-template-columns:1fr;gap:48px}
-  .imersao-photo{order:2}
-}
+/* para quem */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.two .box{padding:36px;border-radius:var(--r-out);background:var(--surface);border:1px solid var(--line)}
+.two h3{font-size:26px;margin-bottom:10px}
+.two p{color:var(--muted)}
 
-/* ---------- cursos ---------- */
-.cursos{padding:120px 0;background:var(--surface)}
-.cursos-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:56px;flex-wrap:wrap}
-.cursos-head h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;line-height:1.05;margin-top:22px;letter-spacing:-.03em;max-width:16ch}
-.cursos-head p{color:var(--muted);max-width:38ch}
-.cursos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.f1-note{
-  display:flex;align-items:center;gap:24px;
-  background:var(--surface2);border:1px solid var(--line);border-left:3px solid var(--red);
-  border-radius:16px;padding:24px 30px;margin-bottom:44px;
-}
-.f1-note .f1-badge{
-  font-family:'Jost',sans-serif;font-weight:900;font-size:1.6rem;
-  background:var(--red);color:#fff;border-radius:12px;
-  min-width:64px;height:64px;display:flex;align-items:center;justify-content:center;
-  letter-spacing:-.02em;
-}
-.f1-note p{font-size:.95rem;color:var(--muted);margin:0}
-.f1-note strong{color:var(--text)}
-@media(max-width:640px){.f1-note{flex-direction:column;align-items:flex-start;gap:16px}}
-.curso{
-  background:var(--surface2);border:1px solid var(--line);border-radius:20px;
-  overflow:hidden;display:flex;flex-direction:column;
-  transition:transform .3s ease,border-color .3s ease;
-}
-.curso:hover{transform:translateY(-8px);border-color:rgba(232,35,46,.5)}
-.curso-img{position:relative;aspect-ratio:4/3;overflow:hidden}
-.curso-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.curso:hover .curso-img img{transform:scale(1.06)}
-.curso-img .lvl{color:#fff;
-  position:absolute;top:16px;left:16px;
-  background:rgba(11,10,9,.8);backdrop-filter:blur(6px);
-  border:1px solid var(--line);border-radius:999px;padding:8px 16px;
-  font-family:'Jost',sans-serif;font-weight:700;font-size:.64rem;
-  text-transform:uppercase;letter-spacing:.18em;
-}
-.curso-img .lvl.red{background:var(--red);border-color:var(--red)}
-.curso-body{padding:28px;display:flex;flex-direction:column;flex:1}
-.curso-body h3{font-size:1.5rem;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:14px}
-.curso-body p{font-size:.92rem;color:var(--muted);margin-bottom:20px}
-.curso-body ul{list-style:none;margin-bottom:28px}
-.curso-body li{
-  font-size:.86rem;padding:9px 0 9px 22px;position:relative;
-  border-bottom:1px solid var(--line);
-}
-.curso-body li::before{content:"";position:absolute;left:0;top:16px;width:8px;height:8px;background:var(--red);border-radius:2px;transform:rotate(45deg)}
-.curso-body .btn{margin-top:auto;justify-content:center}
-@media(max-width:960px){.cursos-grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+/* depoimentos */
+.stars{color:var(--bord);letter-spacing:3px;font-size:17px}
+.rev-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:6px}
+.rev-head a{font:500 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid var(--bord);padding-bottom:2px}
+.revs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:36px}
+.rev{padding:32px;border-radius:var(--r-out);background:var(--surface2);border:1px solid var(--line)}
+.rev blockquote{font:italic 500 21px/1.5 var(--serif);margin:12px 0 20px}
+.rev figcaption{padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.rev figcaption b{display:block;font-weight:500}
+.rev figcaption small{color:var(--muted)}
 
-/* ---------- online ---------- */
-.online{padding:76px 0}
-.online-card{
-  position:relative;border-radius:28px;overflow:hidden;
-  background:linear-gradient(120deg,var(--red-deep),var(--red));
-  display:grid;grid-template-columns:1.15fr .85fr;min-height:460px;
-}
-.online-content{padding:72px 64px;display:flex;flex-direction:column;justify-content:center}
-.online-card .label{color:#fff}
-.online-card .label::before{background:#fff}
-.online-card h2{font-size:clamp(2rem,4vw,3rem);font-weight:800;line-height:1.04;margin:20px 0 18px;letter-spacing:-.03em;color:#fff}
-.online-card p{color:#FBD9DB;max-width:46ch;margin-bottom:34px}
-.online-card .btn{background:#fff;color:var(--red-deep);align-self:flex-start}
-.online-card .btn:hover{background:var(--bg);color:#fff}
-.online-photo{position:relative;min-height:320px}
-.online-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.online-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--red) 0%,transparent 40%)}
-.online-photo .promo{
-  position:absolute;right:26px;bottom:26px;width:150px;height:150px;
-  border-radius:16px;border:4px solid #fff;object-fit:cover;z-index:2;
-  transform:rotate(4deg);box-shadow:0 18px 40px rgba(0,0,0,.35);
-}
-.price-row{display:flex;align-items:center;gap:18px;margin:0 0 32px;flex-wrap:wrap}
-.price-tag{
-  background:#fff;color:var(--red-deep);border-radius:14px;
-  font-family:'Jost',sans-serif;font-weight:600;font-size:1rem;
-  padding:12px 22px;display:inline-flex;align-items:baseline;gap:10px;
-}
-.price-tag strong{font-weight:900;font-size:2.1rem;letter-spacing:-.03em;line-height:1}
-.price-note{
-  font-family:'Jost',sans-serif;font-weight:700;font-size:.7rem;
-  text-transform:uppercase;letter-spacing:.22em;color:#FBD9DB;
-}
-@media(max-width:900px){
-  .online-card{grid-template-columns:1fr}
-  .online-content{padding:52px 32px}
-  .online-photo{order:-1;min-height:240px}
-  .online-photo::after{background:linear-gradient(0deg,var(--red) 0%,transparent 50%)}
-}
-
-/* ---------- sobre ---------- */
-.sobre{padding:0 0 76px}
-.sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-.sobre-photos{position:relative}
-.sobre-photos .main{border-radius:22px;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 20%}
-.sobre-photos .second{
-  position:absolute;right:0;bottom:-40px;width:46%;border-radius:16px;
-  border:6px solid var(--bg);aspect-ratio:1/1;object-fit:cover;
-  filter:grayscale(1);
-}
-.sobre h2{font-size:clamp(2rem,4.2vw,3rem);font-weight:800;line-height:1.06;margin:22px 0 22px;letter-spacing:-.03em}
-.sobre p{color:var(--muted);margin-bottom:16px}
-.quote{
-  margin-top:34px;padding:26px 30px;border-left:3px solid var(--red);
-  background:var(--surface);border-radius:0 16px 16px 0;
-}
-.quote p{font-family:'Jost',sans-serif;font-weight:600;font-size:1.15rem;color:var(--text);line-height:1.4;margin:0}
-.quote small{display:block;margin-top:12px;font-size:.7rem;text-transform:uppercase;letter-spacing:.24em;color:var(--muted)}
-@media(max-width:900px){
-  .sobre .wrap{grid-template-columns:1fr;gap:70px}
-  .sobre-photos{max-width:420px;margin:0 auto}
-}
-
-/* ---------- próxima turma ---------- */
-.curso-next{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
-  border-top:1px solid var(--line);padding-top:16px;margin:0 0 20px!important;color:var(--muted);font-size:.8rem;
-  text-transform:uppercase;letter-spacing:.14em}
-.curso-next strong{color:var(--text);font-size:1rem;letter-spacing:0;text-transform:none}
-
-/* ---------- mentoria advance ---------- */
-.mentoria{padding:84px 0;border-top:1px solid var(--line)}
-.mentoria-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
-.mentoria h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:14px 0 20px}
-.mentoria h2 .red{color:var(--red)}
-.mentoria p{color:var(--muted);max-width:52ch;margin-bottom:28px}
-.mentoria ol{list-style:none;counter-reset:m;display:grid;gap:14px}
-.mentoria ol li{counter-increment:m;display:flex;gap:16px;align-items:baseline;padding:18px 20px;
-  border:1px solid var(--line);border-radius:16px}
-.mentoria ol li::before{content:counter(m);font-weight:800;color:var(--red);min-width:1ch}
-.mentoria ol li strong{display:block;margin-bottom:2px}
-.mentoria ol li span{color:var(--muted);font-size:.92rem}
-@media(max-width:900px){.mentoria-grid{grid-template-columns:1fr;gap:40px}}
-
-/* ---------- cta final ---------- */
-.final{
-  padding:100px 0;position:relative;overflow:hidden;
-  border-top:1px solid var(--line);
-}
-.final::before{
-  content:"";position:absolute;left:-10%;top:-40%;
-  width:700px;height:700px;border-radius:50%;
-  background:radial-gradient(circle,rgba(232,35,46,.14),rgba(242,160,172,.06) 45%,transparent 68%);
-  pointer-events:none;
-}
-.final .wrap{position:relative}
-.final-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:center}
-.final h2{
-  font-size:clamp(2.1rem,4.6vw,3.4rem);font-weight:900;line-height:1.02;
-  letter-spacing:-.03em;text-transform:uppercase;margin:22px 0 20px;max-width:16ch;
-}
-.final h2 .red{color:var(--red)}
-.final p{color:var(--muted);max-width:48ch;margin-bottom:36px}
-.final-cta{display:flex;gap:16px;flex-wrap:wrap}
-.contact-card{
-  background:var(--surface2);border:1px solid var(--line);border-radius:22px;
-  padding:38px 36px;
-}
-.contact-card h3{
-  font-size:.74rem;font-weight:700;text-transform:uppercase;
-  letter-spacing:.26em;color:var(--red);margin-bottom:26px;
-}
-.contact-card dl{display:grid;grid-template-columns:1fr 1fr;gap:26px 28px;margin:0}
-.contact-card dt{
-  font-family:'Jost',sans-serif;font-weight:700;font-size:.68rem;
-  text-transform:uppercase;letter-spacing:.18em;color:var(--muted);margin-bottom:7px;
-}
-.contact-card dd{font-size:.92rem;line-height:1.5;margin:0}
-.contact-card dd a{border-bottom:1px solid var(--red)}
-.contact-card dd a:hover{color:var(--red)}
-@media(max-width:900px){
-  .final-grid{grid-template-columns:1fr;gap:48px}
-  .contact-card dl{grid-template-columns:1fr}
-}
-
-footer{border-top:1px solid var(--line);padding:64px 0 0}
-.foot-grid{
-  display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:56px;
-  padding-bottom:52px;border-bottom:1px solid var(--line);
-}
-.foot-brand p{font-size:.88rem;color:var(--muted);max-width:34ch;margin-top:18px}
-.foot-brand .brand img{height:46px;width:46px;object-fit:cover;border-radius:10px}
-.foot-col h4{
-  font-family:'Jost',sans-serif;font-weight:700;font-size:.7rem;
-  text-transform:uppercase;letter-spacing:.24em;color:var(--muted);margin-bottom:20px;
-}
-.foot-col a{
-  display:block;font-size:.9rem;padding:7px 0;color:var(--text);
-  transition:color .2s;
-}
-.foot-col a:hover{color:var(--red)}
-.foot-bottom{
-  display:flex;align-items:center;justify-content:space-between;
-  gap:16px;flex-wrap:wrap;padding:26px 0;
-}
-.foot-bottom p{font-size:.76rem;color:var(--muted)}
-@media(max-width:820px){
-  .foot-grid{grid-template-columns:1fr;gap:40px}
-}
-
-.depoimentos{padding:76px 0;background:var(--surface)}
-.depo-head{margin-bottom:52px}
-.depo-head h2{font-size:clamp(1.9rem,4vw,3rem);font-weight:800;line-height:1.06;margin:20px 0 20px;letter-spacing:-.03em;max-width:20ch}
-.depo-stars{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.depo-stars .stars{color:#F5B301;font-size:1.15rem;letter-spacing:2px}
-.depo-stars span:last-child{font-family:'Jost',sans-serif;font-weight:600;font-size:.72rem;text-transform:uppercase;letter-spacing:.2em;color:var(--muted)}
-.depo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.depo{
-  background:var(--surface2);border:1px solid var(--line);border-radius:20px;
-  padding:34px 34px 30px;margin:0;position:relative;overflow:hidden;
-  transition:transform .3s ease,border-color .3s ease;
-}
-.depo:hover{transform:translateY(-5px);border-color:rgba(232,35,46,.4)}
-.depo .quote-mark{
-  font-family:'Jost',sans-serif;font-weight:900;font-size:4rem;line-height:.6;
-  color:var(--red);opacity:.25;margin-bottom:10px;
-}
-.depo blockquote{
-  font-size:1.05rem;line-height:1.55;color:var(--text);margin:0 0 26px;font-weight:500;
-}
-.depo figcaption{padding-top:18px;border-top:1px solid var(--line)}
-
-.depo figcaption strong{display:block;font-size:.98rem;margin-bottom:2px}
-.depo figcaption small{font-size:.76rem;color:var(--muted)}
-@media(max-width:820px){.depo-grid{grid-template-columns:1fr}}
-
-.galeria{padding:76px 0}
-.gal-head{margin-bottom:44px;max-width:640px}
-.gal-head h2{font-size:clamp(1.8rem,3.8vw,2.7rem);font-weight:800;line-height:1.08;margin-top:18px;letter-spacing:-.03em}
-.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.gal-item{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4;position:relative}
-.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.gal-item:hover img{transform:scale(1.05)}
-@media(max-width:820px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
-
-
-#topo,#cursos,#imersao,#online,#sobre,#depoimentos,#galeria,#contacto{scroll-margin-top:110px}
-@media(max-width:640px){
-  #topo,#cursos,#imersao,#online,#sobre,#depoimentos,#galeria,#contacto{scroll-margin-top:130px}
-}
-
-/* reveal */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
-.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
-  .reveal{opacity:1;transform:none;transition:none}
-  html{scroll-behavior:auto}
-  .curso,.curso-img img{transition:none}
-}
-.brand img.logo-full{width:auto;height:44px;border-radius:0;object-fit:contain}
-.foot-brand .brand img.logo-full{width:auto;height:44px;border-radius:0}
-.depo-stars a.gl{font-family:"Jost",sans-serif;font-weight:600;font-size:.72rem;text-transform:uppercase;letter-spacing:.2em;color:var(--text);border-bottom:1px solid var(--red);padding-bottom:2px;transition:color .2s}.depo-stars a.gl:hover{color:var(--red)}
-
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.gal img{border-radius:20px;aspect-ratio:3/4;object-fit:cover;width:100%;border:1px solid var(--line);transition:transform .4s}
+.gal img:hover{transform:scale(1.02)}
+.gal img:nth-child(2n){margin-top:28px}
 
 /* combo */
-.combo{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:var(--surface2);position:relative}
-.combo::before{content:"";position:absolute;left:-20%;top:-40%;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(232,35,46,.18),transparent 65%);pointer-events:none}
-.combo-main{position:relative;padding:56px 52px;display:flex;flex-direction:column;align-items:flex-start}
-.combo-tag{font-family:'Jost',sans-serif;font-weight:700;font-size:.66rem;text-transform:uppercase;letter-spacing:.2em;background:var(--red);color:#fff;border-radius:999px;padding:8px 16px}
-.combo-main h3{font-size:clamp(2.1rem,4.2vw,3.2rem);font-weight:900;line-height:1.02;letter-spacing:-.03em;margin:22px 0 16px;text-transform:uppercase}
-.combo-main>p{color:var(--muted);max-width:46ch;margin-bottom:28px}
-.combo-price{display:flex;align-items:flex-end;gap:32px;margin-bottom:32px;flex-wrap:wrap}
-.combo-price small{display:block;font-family:'Jost',sans-serif;font-weight:600;font-size:.62rem;text-transform:uppercase;letter-spacing:.2em;color:var(--muted);margin-bottom:6px}
-.combo-price s{font-family:'Jost',sans-serif;font-weight:700;font-size:1.9rem;color:var(--muted);text-decoration-color:var(--red);text-decoration-thickness:3px}
-.combo-price strong{font-family:'Jost',sans-serif;font-weight:900;font-size:clamp(3.4rem,7vw,5rem);letter-spacing:-.04em;line-height:.9;color:var(--text)}
-.combo-main .combo-alt{margin:22px 0 0;max-width:none;font-size:.84rem;color:var(--muted)}
-.combo-list{list-style:none;position:relative;display:grid;align-content:center;gap:14px;padding:40px 44px 40px 0}
-.combo-list a{display:grid;grid-template-columns:96px 1fr auto;gap:18px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:18px;background:rgba(11,10,9,.55);backdrop-filter:blur(6px);transition:transform .3s ease,border-color .3s ease}
-.combo-list a:hover{transform:translateX(6px);border-color:rgba(232,35,46,.55)}
-.combo-list img{width:96px;height:96px;object-fit:cover;border-radius:12px}
-.combo-list strong{display:block;font-family:'Jost',sans-serif;font-weight:800;font-size:1.08rem;line-height:1.15;margin-bottom:4px}
-.combo-list span{font-size:.82rem;color:var(--muted);line-height:1.4;display:block}
-.combo-list i{font-style:normal;font-family:'Jost',sans-serif;font-weight:700;font-size:.9rem;color:var(--muted);text-decoration:line-through;text-decoration-color:var(--red);padding-right:6px}
-@media(max-width:960px){.combo{grid-template-columns:1fr}.combo-main{padding:40px 28px 24px}.combo-list{padding:0 20px 28px}.combo-list a{grid-template-columns:72px 1fr}.combo-list img{width:72px;height:72px}.combo-list i{display:none}}
+.combo-sec{background:var(--bord);color:var(--on-d);--text:var(--on-d);--muted:var(--on-d-m);--line:var(--line-d)}
+.combo-sec .eyebrow{color:var(--on-d)}.combo-sec .eyebrow::before{background:var(--on-d)}
+.combo-sec .lead{color:var(--on-d-m)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.card{display:block;border-radius:var(--r-out);padding:var(--pad);background:rgba(241,236,230,.06);border:1px solid var(--line-d);transition:transform .3s,border-color .3s,background .3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(241,236,230,.5);background:rgba(241,236,230,.1)}
+.card .vis{position:relative;border-radius:var(--r-in);aspect-ratio:4/3.1;overflow:hidden}
+.card .vis img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover .vis img{transform:scale(1.05)}
+.card .vis::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(58,14,20,.7))}
+.card .num{position:absolute;right:16px;top:8px;z-index:1;font:500 96px/1 var(--serif);color:transparent;-webkit-text-stroke:1.2px rgba(241,236,230,.7)}
+.card .body{padding:22px 20px 20px}
+.card .n{font:500 11.5px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--on-d-m)}
+.card h3{font-size:27px;margin:8px 0 10px}
+.card p{color:var(--on-d-m);font-size:15.5px}
+.card .val{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line-d);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--on-d-m)}
+.card .val s{font:500 22px var(--serif);letter-spacing:0;color:var(--on-d-m);text-decoration-thickness:1px}
+.stack{margin-top:24px;display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch}
+.tbl{border-radius:var(--r-out);background:rgba(241,236,230,.06);border:1px solid var(--line-d);padding:8px 28px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line-d)}
+.row:last-child{border-bottom:0}
+.row b{font:500 20px var(--serif)}
+.row small{display:block;font-size:14px;color:var(--on-d-m);margin-top:2px}
+.row .v{font:500 24px var(--serif);white-space:nowrap}
+.row .v.free{font:500 11.5px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--on-d-m)}
+.row.tot .v{text-decoration:line-through;text-decoration-thickness:1px;color:var(--on-d-m)}
+.buy{position:relative;border-radius:var(--r-out);padding:36px 30px;background:var(--cream);color:var(--bord);display:flex;flex-direction:column;justify-content:center;gap:12px;overflow:hidden}
+.buy small{font:500 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.buy .price-big{font:500 clamp(70px,8vw,100px)/.9 var(--serif);letter-spacing:-.03em}
+.buy .price-big sup{font-size:.4em;vertical-align:top;position:relative;top:.16em}
+.buy p{font-size:15.5px;color:rgba(79,19,27,.8)}
+.buy .btn{margin-top:6px}
+.stamp{position:absolute;right:20px;top:20px;width:92px;height:92px;border-radius:50%;background:var(--bord);color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;font:500 10.5px var(--sans);letter-spacing:.18em;text-transform:uppercase;transform:rotate(10deg);animation:float 3.6s ease-in-out infinite}
+.stamp b{font:500 26px/1 var(--serif);letter-spacing:0;margin-top:2px}
+@keyframes float{50%{transform:rotate(6deg) translateY(-7px)}}
+.until{font:500 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
+.count{display:flex;gap:10px}
+.count div{min-width:66px;text-align:center;padding:12px 8px;border-radius:16px;background:rgba(79,19,27,.08);border:1px solid rgba(79,19,27,.18)}
+.count b{display:block;font:500 30px/1 var(--serif);font-variant-numeric:tabular-nums}
+.count span{font:500 10.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.btn.shine{position:relative;overflow:hidden}
+.btn.shine::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.3),transparent);transform:skewX(-20deg);animation:sheen 3.4s ease-in-out infinite}
+@keyframes sheen{0%{left:-60%}55%,100%{left:130%}}
+.alt{margin-top:22px;text-align:center;color:var(--on-d-m);font-size:15px}
 
-/* destaque da oferta */
-.topbar{padding:13px 20px;background:linear-gradient(90deg,var(--red-deep),var(--red),var(--red-deep));background-size:200% 100%;animation:shine 6s linear infinite}
-.topbar .tb-text s{opacity:.75}
-@keyframes shine{to{background-position:200% 0}}
-.hero-offer{display:inline-flex;align-items:center;gap:14px;margin:0 0 26px;padding:8px 18px 8px 8px;border:1px solid rgba(232,35,46,.55);border-radius:999px;background:rgba(232,35,46,.10);backdrop-filter:blur(6px);
-  opacity:0;transform:translateY(18px);animation:fadeup .9s cubic-bezier(.2,.8,.2,1) .45s forwards;transition:background .3s,border-color .3s}
-.hero-offer:hover{background:rgba(232,35,46,.2);border-color:var(--red)}
-.hero-offer b{font-family:'Jost',sans-serif;font-weight:800;font-size:.64rem;text-transform:uppercase;letter-spacing:.18em;background:var(--red);color:#fff;border-radius:999px;padding:8px 14px}
-.hero-offer span{font-size:.92rem;color:var(--muted)}
-.hero-offer span strong{font-family:'Jost',sans-serif;font-weight:900;color:var(--text);font-size:1.05rem}
-.hero-offer span s{color:var(--muted);opacity:.7;margin-left:4px}
-.hero-offer i{font-style:normal;color:var(--red);transition:transform .25s}
-.hero-offer:hover i{transform:translateX(4px)}
-.combo{border-color:rgba(232,35,46,.55);box-shadow:0 0 0 1px rgba(232,35,46,.25),0 40px 120px rgba(232,35,46,.18);background:linear-gradient(135deg,#2a0f12 0%,var(--surface2) 45%)}
-.combo::after{content:"";position:absolute;inset:-1px;border-radius:28px;padding:1px;pointer-events:none;
-  background:conic-gradient(from var(--ang,0deg),transparent 0 70%,var(--red) 85%,transparent);
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:ang 6s linear infinite}
-@property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
-@keyframes ang{to{--ang:360deg}}
-.combo-main h3{font-size:clamp(2.4rem,5vw,3.8rem)}
-.combo-price strong{font-size:clamp(4rem,8.5vw,6.2rem);color:#fff}
-.combo-price .save{align-self:center;font-family:'Jost',sans-serif;font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:#fff;background:var(--red);border-radius:12px;padding:10px 16px;transform:rotate(-3deg)}
-.count{display:flex;gap:10px;margin:0 0 28px}
-.count div{min-width:68px;text-align:center;padding:12px 8px 10px;border:1px solid var(--line);border-radius:14px;background:rgba(11,10,9,.6)}
-.count b{display:block;font-family:'Jost',sans-serif;font-weight:900;font-size:1.7rem;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.count small{display:block;margin-top:6px;font-family:'Jost',sans-serif;font-weight:600;font-size:.58rem;text-transform:uppercase;letter-spacing:.2em;color:var(--muted)}
-.btn-big{padding:20px 40px;font-size:.9rem;animation:pulsebtn 2.6s ease-in-out infinite}
-@keyframes pulsebtn{0%,100%{box-shadow:0 0 0 0 rgba(232,35,46,.5)}50%{box-shadow:0 0 0 14px rgba(232,35,46,0)}}
-@media(max-width:640px){.topbar .tb-text{text-align:center}.hero-offer{flex-wrap:wrap;border-radius:22px}.count div{min-width:60px}}
-@media(prefers-reduced-motion:reduce){.topbar,.combo::after,.btn-big{animation:none}.hero-offer{animation:none;opacity:1;transform:none}}
+/* online */
+.on-card{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(28px,5vw,56px);border-radius:var(--r-out);background:var(--surface);border:1px solid var(--line)}
+.on-card .price{display:flex;align-items:baseline;gap:14px;margin:22px 0 26px;flex-wrap:wrap}
+.on-card .price b{font:500 clamp(56px,7vw,84px)/.9 var(--serif);letter-spacing:-.03em}
+.on-card .price span{font:500 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.on-img{position:relative}
+.on-img img{border-radius:var(--r-in);aspect-ratio:4/5;object-fit:cover;width:100%;object-position:50% 25%}
+.on-img .promo{position:absolute;left:-18px;bottom:-18px;width:44%;border-radius:16px;box-shadow:0 24px 50px -20px rgba(58,14,20,.6);border:4px solid var(--bg);aspect-ratio:auto}
 
-/* pop-up de saída */
-.exit{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(5,4,4,.78);backdrop-filter:blur(8px);opacity:0;transition:opacity .35s ease}
+/* mentoria */
+.ment{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,6vw,80px);align-items:center}
+.ment ol{list-style:none;counter-reset:m;display:grid;gap:14px}
+.ment li{counter-increment:m;display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:start;padding:22px;border-radius:20px;background:var(--surface2);border:1px solid var(--line)}
+.ment li::before{content:"0" counter(m);font:500 34px/1 var(--serif);color:var(--bord)}
+.ment li b{display:block;font:500 20px var(--serif)}
+.ment li span{font-size:15.5px;color:var(--muted)}
+.ment .btn{margin-top:26px}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font:500 22px var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 30px/1 var(--sans);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;max-width:70ch}
+
+/* final */
+.final{text-align:center;background:var(--surface)}
+.final h2{font-size:clamp(36px,6vw,74px)}
+.final .lead{margin-inline:auto}
+.final .acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.where{margin-top:26px;font-size:15px;color:var(--muted)}
+.where a{border-bottom:1px solid var(--bord)}
+
+/* footer */
+footer{background:var(--bord);color:var(--on-d-m);padding:64px 0 110px;font-size:15px}
+.ft-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid var(--line-d)}
+.ft-brand{display:flex;flex-direction:column;gap:16px}
+.ft-brand img{height:56px;width:auto}
+.ft-brand p{max-width:34ch}
+.ft-col h4{font:500 12px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--on-d);margin-bottom:16px}
+.ft-col p{margin-bottom:8px}
+.ft-col a{color:var(--on-d);border-bottom:1px solid rgba(241,236,230,.35)}
+.ft-bot{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;padding-top:26px;font-size:13px}
+
+/* sticky mobile */
+.sticky-cta{display:none}
+
+/* exit */
+.exit{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(58,14,20,.72);backdrop-filter:blur(8px);opacity:0;transition:opacity .35s ease}
 .exit[hidden]{display:none}
 .exit.show{opacity:1}
-.exit-box{position:relative;width:100%;max-width:560px;padding:44px 44px 36px;border-radius:26px;border:1px solid rgba(232,35,46,.55);
-  background:linear-gradient(145deg,#2a0f12,var(--surface2) 55%);box-shadow:0 40px 120px rgba(232,35,46,.25);
-  transform:translateY(24px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.exit-box{position:relative;width:100%;max-width:540px;padding:44px 44px 36px;border-radius:26px;background:var(--bord);color:var(--on-d);box-shadow:0 40px 120px rgba(0,0,0,.4);transform:translateY(16px) scale(.98);transition:transform .4s cubic-bezier(.22,1,.36,1)}
 .exit.show .exit-box{transform:none}
-.exit-box h2{font-size:clamp(2rem,5vw,2.8rem);font-weight:900;line-height:1.02;letter-spacing:-.03em;text-transform:uppercase;margin:18px 0 14px}
-.exit-box>p{color:var(--muted);margin-bottom:24px}
-.exit-box .combo-price strong{font-size:clamp(3.4rem,10vw,4.6rem)}
-.exit-box .btn{width:100%;justify-content:center}
-.exit-x{position:absolute;right:16px;top:12px;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:var(--text);font-size:1.5rem;line-height:1;cursor:pointer;transition:background .2s}
-.exit-x:hover{background:rgba(255,255,255,.18)}
-.exit-wa{display:block;text-align:center;margin-top:16px;font-size:.84rem;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px;width:max-content;margin-left:auto;margin-right:auto}
-.exit-wa:hover{color:var(--text)}
+.exit-box .tag{font:500 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--on-d-m)}
+.exit-box h2{font-size:clamp(30px,5vw,42px);margin:14px 0 12px}
+.exit-box>p{color:var(--on-d-m);margin-bottom:20px}
+.exit-box .px{display:flex;align-items:baseline;gap:12px;margin-bottom:22px}
+.exit-box .px small{font:500 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--on-d-m)}
+.exit-box .px strong{font:500 64px/1 var(--serif)}
+.exit-box .btn{width:100%}
+.exit-x{position:absolute;right:16px;top:12px;width:40px;height:40px;border:0;border-radius:50%;background:rgba(241,236,230,.14);color:var(--cream);font-size:1.5rem;line-height:1;cursor:pointer}
+.exit-x:hover{background:rgba(241,236,230,.28)}
 @media(max-width:520px){.exit-box{padding:36px 24px 28px}}
-@media(prefers-reduced-motion:reduce){.exit,.exit-box{transition:none}}
-/* ===== movimento e efeitos (2026-12) ===== */
-.progress{position:fixed;left:0;right:0;top:0;height:3px;z-index:100;pointer-events:none}
-.progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--red),var(--rose));transform:scaleX(0);transform-origin:left;will-change:transform}
-.glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:1;
-  background:radial-gradient(circle,rgba(232,35,46,.10),rgba(242,160,172,.04) 45%,transparent 68%);opacity:0;transition:opacity .6s;will-change:transform}
-.glow.on{opacity:1}
-header{transition:background .35s ease,box-shadow .35s ease}
-header .nav{transition:height .35s ease}
-header.scrolled{background:rgba(11,10,9,.94);box-shadow:0 10px 40px rgba(0,0,0,.35)}
-header.scrolled .nav{height:64px}
-.nav ul a{position:relative;padding:6px 0}
-.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
-.nav ul a:hover::after,.nav ul a.act::after{transform:scaleX(1)}
-.nav ul a.act{color:var(--text)}
 
-/* hero em camadas */
-.hero .wrap{width:100%}
-.hero-proof div strong span{font:inherit;letter-spacing:inherit;text-transform:none;color:inherit;display:inline}
-.hero-bg{overflow:hidden}
-.hero-img{position:absolute;inset:-6% 0 -6% 0;background:url("hero.jpg") center 16%/cover no-repeat;will-change:transform;transform:translate3d(0,var(--py,0px),0) scale(var(--sc,1.08))}
-.hero-bg{background:none}
-.hero-orb{position:absolute;right:8%;top:14%;width:340px;height:340px;border-radius:50%;z-index:1;pointer-events:none;
-  background:radial-gradient(circle at 35% 35%,rgba(242,160,172,.20),rgba(232,35,46,.10) 50%,transparent 70%);
-  filter:blur(8px);animation:orb 9s ease-in-out infinite;transform:translate3d(var(--ox,0px),var(--oy,0px),0)}
-@keyframes orb{0%,100%{margin-top:0}50%{margin-top:-26px}}
-.hero-text{transform:translate3d(0,var(--ty,0px),0);opacity:var(--op,1);will-change:transform,opacity}
-.split .ln{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
-.split .ln>span{display:inline-block;transform:translateY(110%);animation:rise .95s cubic-bezier(.2,.8,.2,1) forwards}
-.split .ln:nth-child(2)>span{animation-delay:.12s}
-.split .ln:nth-child(3)>span{animation-delay:.24s}
-.hero p.lead,.hero-cta,.hero-proof{opacity:0;transform:translateY(22px);animation:fadeup .9s cubic-bezier(.2,.8,.2,1) forwards}
-.hero p.lead{animation-delay:.55s}.hero-cta{animation-delay:.7s}.hero-proof{animation-delay:.85s}
-@keyframes rise{to{transform:none}}
-@keyframes fadeup{to{opacity:1;transform:none}}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.hero h1 .ln{overflow:hidden}
+.js .hero h1 .ln>span{display:block;transform:translateY(105%);animation:up 1s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(.15s + var(--i,0)*.12s)}
+@keyframes up{to{transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none;transition:none}
+  .js .hero h1 .ln>span{transform:none;animation:none}
+  .pimg img,.sweep,.photo::before,.gbadge,.gb-bar i,.gb-dot,.stamp,.btn.shine::after{animation:none}
+  html{scroll-behavior:auto}.exit,.exit-box{transition:none}
+}
 
-/* reveal mais fino */
-.reveal{opacity:0;transform:translateY(34px);filter:blur(6px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1),filter .9s ease;transition-delay:var(--d,0s)}
-.reveal.in{opacity:1;transform:none;filter:none}
-
-/* fotos com cortina */
-.metodo-photo img,.imersao-photo img,.sobre-photos .main,.gal-item img{will-change:transform}
-.imersao-photo.reveal img,.sobre-photos.reveal img,.gal-item.reveal img{clip-path:inset(0 0 100% 0);transition:clip-path 1.2s cubic-bezier(.2,.8,.2,1) .1s,transform .6s ease}
-.imersao-photo.reveal.in img,.sobre-photos.reveal.in img,.gal-item.reveal.in img{clip-path:inset(0 0 0 0)}
-.imersao-photo,.sobre-photos{overflow:hidden;border-radius:22px}
-.par{transform:translate3d(0,var(--py,0px),0) scale(1.08)}
-
-/* botões */
-.btn{position:relative;overflow:hidden;isolation:isolate;will-change:transform}
-.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .7s ease;z-index:-1;pointer-events:none}
-.btn:hover::after{left:130%}
-
-/* cartões dos cursos */
-.cursos-grid{perspective:1200px}
-.curso{position:relative;transform-style:preserve-3d;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease,border-color .3s ease}
-.curso:hover{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-8px)}
-.curso::before{content:"";position:absolute;inset:0;border-radius:20px;pointer-events:none;z-index:3;opacity:0;transition:opacity .3s;
-  background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.10),transparent 55%)}
-.curso:hover::before{opacity:1}
-.curso-next strong.preco{font-family:'Jost',sans-serif;font-weight:900;font-size:1.9rem;letter-spacing:-.03em;color:var(--text)}
-.curso-next{align-items:center}
-
-/* curso online */
-.online-photo .promo{animation:floaty 6s ease-in-out infinite}
-@keyframes floaty{0%,100%{transform:rotate(4deg) translateY(0)}50%{transform:rotate(2deg) translateY(-12px)}}
-.online-card::before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(255,255,255,.05),transparent 30%);animation:spin 14s linear infinite;pointer-events:none}
-@keyframes spin{to{transform:rotate(360deg)}}
-.online-content,.online-photo{position:relative;z-index:1}
-
-/* depoimentos e galeria */
-.depo{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
-.depo:hover{box-shadow:0 24px 60px rgba(0,0,0,.4)}
-.gal-item{transition:transform .5s ease}
-.gal-item:hover{transform:translateY(-6px)}
-
-/* CTA fixo no telemóvel */
-.sticky-cta{display:none}
-@media(max-width:820px){
-  .sticky-cta{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:80;justify-content:center;align-items:center;gap:10px;
-    background:var(--wa);color:#fff;border-radius:999px;padding:16px 20px;font-family:'Jost',sans-serif;font-weight:800;font-size:.8rem;
-    text-transform:uppercase;letter-spacing:.12em;box-shadow:0 14px 40px rgba(0,0,0,.5);
-    transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+@media (max-width:900px){
+  .nav ul{display:none}
+  .wordmark{font-size:10px}
+  .hero{padding-top:100px;min-height:auto}
+  .hero h1 .ln{white-space:normal}
+  .hero-grid,.split,.two,.stack,.on-card,.ment,.revs{grid-template-columns:1fr}
+  .hero .photo{order:-1;max-width:440px}
+  .hero .photo img{aspect-ratio:1/1;object-position:50% 14%}
+  .gbadge{left:12px;bottom:12px;min-width:200px;padding:14px 16px}.gb-num b{font-size:42px}
+  .cards{grid-template-columns:1fr}
+  .proof-in{grid-template-columns:1fr 1fr}
+  .proof-in div:nth-child(3){border-left:0}
+  .proof-in div:nth-child(n+3){border-top:1px solid var(--line)}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .tbl{padding:4px 20px}
+  .ft-top{grid-template-columns:1fr 1fr;gap:32px}.ft-brand{grid-column:1/-1}
+  .on-img .promo{left:12px;bottom:12px}
+  .nav .btn{padding:12px 16px;font-size:11px;letter-spacing:.14em;white-space:nowrap}
+  .sticky-cta{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:80;justify-content:center;align-items:center;gap:10px;padding:18px;border-radius:999px;background:var(--bord);color:var(--cream);font:500 13px var(--sans);letter-spacing:.18em;text-transform:uppercase;box-shadow:0 14px 40px rgba(79,19,27,.35);transform:translateY(160%);transition:transform .35s}
   .sticky-cta.show{transform:none}
-  footer{padding-bottom:90px}
-  .hero-orb{width:220px;height:220px;right:-40px}
-  .glow{display:none}
 }
-@media(hover:none){.glow{display:none}.curso{transform:none!important}}
-@media(prefers-reduced-motion:reduce){
-  .split .ln>span,.hero p.lead,.hero-cta,.hero-proof{animation:none;transform:none;opacity:1}
-  .reveal{opacity:1;transform:none;filter:none;transition:none}
-  .reveal img{clip-path:none!important;transition:none}
-  .hero-orb,.online-photo .promo,.online-card::before{animation:none}
-  .hero-img,.par,.hero-text{transform:none!important}
-  .btn::after{display:none}
-}
-
-/* ===== identidade nova: creme + bordeaux, Bodoni Moda + Jost ===== */
-:root{--cream:#F1ECE6;--bord:#4F131B;--bg:#F1ECE6;--surface:#E9E1D7;--surface2:#F7F3EE;--text:#4F131B;--muted:rgba(79,19,27,.74);
-  --line:rgba(79,19,27,.16);--red:#4F131B;--red-deep:#3A0E14;--rose:#9B6A70;--wa:#4F131B;--wa-dark:#3A0E14}
-body{font-family:'Jost',sans-serif;font-size:17px;line-height:1.7}
-h1,h2,h3,.curso-next strong,.hero-proof strong,.combo-price strong,.combo-price s,.count b,.exit-box h2,.pilar .n,.price-tag strong,.depo blockquote,.quote p{font-family:'Bodoni Moda','Didot',Georgia,serif!important;font-weight:500!important;letter-spacing:-.01em}
-h1 .red,h2 .red,.final h2 .red,.mentoria h2 .red{font-style:italic;color:var(--bord)}
-.label{letter-spacing:.34em;color:var(--bord);font-weight:500}.label::before{height:1px;background:var(--bord)}
-.btn{font-weight:500;letter-spacing:.2em;font-size:.76rem;text-transform:uppercase}
-.btn-red{background:var(--bord);color:var(--cream)}
-.btn-red:hover{background:var(--red-deep);color:var(--cream)}
-.btn-ghost{border-color:rgba(79,19,27,.4);color:var(--bord)}
-.btn-ghost:hover{border-color:var(--bord);background:var(--bord);color:var(--cream)}
-.btn-wa{background:var(--bord);color:var(--cream)}.btn-wa:hover{background:var(--red-deep);color:var(--cream)}
-a:focus-visible,.btn:focus-visible{outline-color:var(--bord)}
-.progress i{background:var(--bord)}
-.glow{background:radial-gradient(circle,rgba(79,19,27,.07),transparent 65%)}
-/* cabeçalho */
-header{background:rgba(241,236,230,.86)}
-header.scrolled{background:rgba(241,236,230,.96);box-shadow:0 10px 40px rgba(79,19,27,.10)}
-.brand{gap:14px}
-.brand .logo-rm{height:46px;width:auto;border-radius:0}
-.wordmark{font-family:'Jost',sans-serif;font-weight:500;font-size:.66rem;letter-spacing:.34em;line-height:1.5;text-transform:uppercase;color:var(--bord)}
-.nav ul a{font-weight:500;letter-spacing:.2em;font-size:.7rem}
-.nav ul a::after{background:var(--bord)}
-/* hero */
-.hero::before{background:radial-gradient(circle,rgba(79,19,27,.07),transparent 65%)}
-.hero-bg::after{background:linear-gradient(90deg,var(--bg) 0%,rgba(241,236,230,.78) 28%,rgba(241,236,230,0) 64%),linear-gradient(0deg,var(--bg) 0%,transparent 26%),linear-gradient(180deg,var(--bg) 0%,transparent 14%)}
-.hero-text h1{text-transform:none;font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.02;max-width:none;letter-spacing:-.02em}
-.hero p.lead{color:var(--muted);font-size:1.12rem;max-width:46ch}
-.hero-proof div strong{font-size:2.3rem}
-.hero-proof div span{letter-spacing:.2em;font-weight:500}
-.hero-proof{border-top:1px solid var(--line);padding-top:26px}
-@media(max-width:900px){.hero-bg{opacity:.22}.hero-bg::after{background:linear-gradient(0deg,var(--bg) 6%,rgba(241,236,230,.5))}}
-/* faixa */
-.marquee{background:var(--bord);color:var(--cream);border-color:transparent}
-.marquee span{font-weight:500;letter-spacing:.34em;font-size:.78rem}
-.marquee span::after{background:rgba(241,236,230,.5)}
-/* secções */
-.sobre{padding:96px 0 96px}
-.sobre h2,.imersao h2,.depo-head h2,.gal-head h2,.cursos-head h2,.mentoria h2,.final h2,.online-card h2{font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.08;text-transform:none}
-.imersao-photo .live{background:rgba(241,236,230,.9);color:var(--bord);border-color:var(--line)}
-.imersao-photo .live i{background:var(--bord)}
-.imersao li::before{color:var(--bord)}
-.quote{background:var(--surface);border-left:2px solid var(--bord)}
-.quote p{font-size:1.4rem;font-style:italic;line-height:1.35}
-.depoimentos{background:var(--surface)}
-.depo{background:var(--surface2);border-color:var(--line)}
-.depo:hover{border-color:rgba(79,19,27,.4);box-shadow:0 24px 60px rgba(79,19,27,.12)}
-.depo .quote-mark{color:var(--bord);opacity:.3}
-.depo blockquote{font-size:1.18rem;line-height:1.5}
-.depo-stars .stars{color:var(--bord)}
-.depo-stars a.gl{border-color:var(--bord);color:var(--bord)}.depo-stars a.gl:hover{color:var(--bord)}
-.gal-item{border-color:var(--line)}
-.mentoria ol li{background:var(--surface2)}
-.mentoria ol li::before{color:var(--bord)}
-.final::before{background:radial-gradient(circle,rgba(79,19,27,.08),transparent 68%)}
-.contact-card{background:var(--surface2)}
-.contact-card h3{color:var(--bord)}
-.contact-card dd a{border-color:var(--bord)}.contact-card dd a:hover{color:var(--bord)}
-.foot-col a:hover{color:var(--bord)}
-footer .logo-rm{height:54px}
-/* combo: o momento escuro da página */
-.cursos{background:var(--bg);padding:110px 0}
-.combo,.online-card,.exit-box{--text:#F1ECE6;--muted:rgba(241,236,230,.78);--line:rgba(241,236,230,.2);color:var(--cream)}
-.combo{background:var(--bord);border-color:var(--bord);box-shadow:0 40px 100px rgba(79,19,27,.28)}
-.combo::before{background:radial-gradient(circle,rgba(241,236,230,.10),transparent 65%)}
-.combo::after{background:conic-gradient(from var(--ang,0deg),transparent 0 70%,rgba(241,236,230,.7) 85%,transparent)}
-.combo-tag{background:var(--cream);color:var(--bord);font-weight:600;letter-spacing:.22em}
-.combo-main h3{text-transform:none;font-size:clamp(2.4rem,5vw,3.8rem);line-height:1.04}
-.combo-price strong{color:var(--cream)}
-.combo-price .save{background:var(--cream);color:var(--bord);font-weight:600;border-radius:999px;transform:none}
-.combo .btn-red,.exit-box .btn-red,.online-card .btn{background:var(--cream);color:var(--bord)}
-.combo .btn-red:hover,.exit-box .btn-red:hover,.online-card .btn:hover{background:#fff;color:var(--bord)}
-.count div{background:rgba(241,236,230,.08);border-color:rgba(241,236,230,.22)}
-.combo-list a{background:rgba(241,236,230,.07);border-color:rgba(241,236,230,.2)}
-.combo-list a:hover{border-color:var(--cream)}
-.combo-list i{text-decoration-color:var(--cream)}
-.btn-big{animation:none}
-/* online */
-.online-card{background:linear-gradient(120deg,#3A0E14,var(--bord))}
-.online-card::before{display:none}
-.online-card .label{color:var(--cream)}.online-card .label::before{background:var(--cream)}
-.online-card p{color:rgba(241,236,230,.82)}
-.online-photo::after{background:linear-gradient(90deg,#4F131B 0%,transparent 40%)}
-.price-tag{background:var(--cream);color:var(--bord)}
-.price-note{color:rgba(241,236,230,.8)}
-/* pop-up */
-.exit{background:rgba(58,14,20,.72)}
-.exit-box{background:var(--bord);border-color:var(--bord);box-shadow:0 40px 120px rgba(0,0,0,.4)}
-.exit-box h2{text-transform:none;font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.08}
-.exit-x{background:rgba(241,236,230,.14);color:var(--cream)}.exit-x:hover{background:rgba(241,236,230,.28)}
-@media(max-width:560px){.nav .btn{padding:11px 16px;font-size:.62rem;letter-spacing:.14em;white-space:nowrap}.wordmark{font-size:.56rem;letter-spacing:.26em}.brand .logo-rm{height:40px}}
-/* CTA fixo */
-@media(max-width:820px){.sticky-cta{background:var(--bord);color:var(--cream);font-weight:500;letter-spacing:.18em;box-shadow:0 14px 40px rgba(79,19,27,.35)}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -786,380 +317,280 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Academy Rafa Mendonça", "url": "https://academyrafamendonca.com/", "logo": "https://academyrafamendonca.com/icon-rm-512.png", "image": "https://academyrafamendonca.com/share.jpg", "description": "Formação profissional em manicure em Lisboa com o Método Rafa Mendonça.", "telephone": "+351961867113", "address": {"@type": "PostalAddress", "addressLocality": "Lisboa", "addressCountry": "PT"}, "sameAs": ["https://www.instagram.com/academyrafamendonca", "https://www.instagram.com/rafamendoncanails"]}</script>
 </head>
 <body>
-<div class="progress" aria-hidden="true"><i></i></div>
-<div class="glow" aria-hidden="true"></div>
-
-<header>
+<header id="hd">
   <div class="wrap nav">
-    <a class="brand" href="#topo" aria-label="Academy Rafa Mendonça"><img class="logo-rm" src="logo-rm.png" alt="" width="40" height="49"><span class="wordmark">Academy<br>Rafa Mendonça</span></a>
+    <a class="brand" href="#topo" aria-label="Academy Rafa Mendonça"><img src="logo-rm.png" alt="" width="40" height="49"><span class="wordmark">Academy<br>Rafa Mendonça</span></a>
     <ul>
       <li><a href="#sobre">A Rafa</a></li>
       <li><a href="#imersao">Imersão</a></li>
       <li><a href="#depoimentos">Alunas</a></li>
-      <li><a href="#galeria">Turmas</a></li>
       <li><a href="#cursos">Combo</a></li>
       <li><a href="#online">Online</a></li>
     </ul>
-    <a class="btn btn-red" href="#cursos">Ver o combo</a>
+    <a class="btn sm" href="#cursos">Ver o combo</a>
   </div>
 </header>
 
+<main>
+<!-- HERO -->
 <section class="hero" id="topo">
-  <div class="hero-bg" role="img" aria-label="Rafa Mendonça"><div class="hero-img"></div></div>
-  <div class="hero-orb" aria-hidden="true"></div>
-  <div class="wrap">
-    <div class="hero-text reveal">
-      <h1 class="split"><span class="ln"><span>O Método</span></span> <span class="ln"><span class="red">Rafa</span></span> <span class="ln"><span class="red">Mendonça</span></span></h1>
-      <p class="lead">Para quem quer viver da manicure e conquistar a sua independência financeira. 16 anos de experiência num método comprovado — da cuticulagem perfeita ao Molde F1.</p>
-      <div class="hero-cta">
-        <a class="btn btn-red" href="#sobre">Conhecer a Rafa <span class="arr">→</span></a>
-        <a class="btn btn-ghost" href="#imersao">A imersão em Lisboa</a>
-      </div>
-      <div class="hero-proof">
-        <div><strong data-count="16">16</strong><span>anos como manicure profissional</span></div>
-        <div><strong data-count="6">6</strong><span>anos como instrutora</span></div>
-        <div><strong>+<span data-count="144">144</span></strong><span>alunas formadas</span></div>
-        <div><strong>+5 mil</strong><span>clientes atendidas</span></div>
-      </div>
+  <div class="hero-grid">
+    <div>
+      <h1><span class="ln"><span style="--i:0">Para quem quer viver</span></span><span class="ln"><span style="--i:1">da manicure e conquistar</span></span><span class="ln"><span style="--i:2">a sua <em>independência</em></span></span><span class="ln"><span style="--i:3"><em>financeira.</em></span></span></h1>
+      <p class="lead">16 anos de experiência num método comprovado, da cuticulagem perfeita ao Molde F1.</p>
+    </div>
+    <div class="photo">
+      <div class="pimg"><img src="hero.jpg" alt="Rafa Mendonça, instrutora da Academy Rafa Mendonça" width="1300" height="1611" fetchpriority="high"><i class="sweep"></i></div>
+      <div class="gbadge"><div class="gb-top"><span class="gb-dot"></span>Academy Rafa Mendonça</div><div class="gb-num"><b data-count-up="144">144</b><span>alunas<br>formadas</span></div><div class="gb-bar"><i></i></div></div>
     </div>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Método Rafa Mendonça</span><span>16 anos de experiência</span><span>Imersão em Lisboa</span><span>Manicure Perfeita</span><span>Molde F1 Gel &amp; Acrílico</span><span>3 cursos pelo preço de 1</span>
-    <span>Método Rafa Mendonça</span><span>16 anos de experiência</span><span>Imersão em Lisboa</span><span>Manicure Perfeita</span><span>Molde F1 Gel &amp; Acrílico</span><span>3 cursos pelo preço de 1</span>
+<!-- PROVA -->
+<section class="proof">
+  <div class="wrap proof-in">
+    <div class="rv"><b data-count-up="16">16</b><span>anos de experiência</span></div>
+    <div class="rv" style="--d:.08s"><b data-count-up="144">144</b><span>alunas formadas</span></div>
+    <div class="rv" style="--d:.16s"><b>+40 mil</b><span>atendimentos no atelier</span></div>
+    <div class="rv" style="--d:.24s"><b>6 meses</b><span>de acompanhamento</span></div>
   </div>
-</div>
+</section>
 
-<section class="sobre" id="sobre">
-  <div class="wrap">
-    <div class="sobre-photos reveal">
-      <img loading="lazy" decoding="async" class="main par" src="sobre.jpg" alt="Rafa Mendonça">
-    </div>
-    <div class="reveal">
-      <span class="label">Quem a vai formar</span>
-      <h2>De Foz do Iguaçu para Lisboa. Da sala de casa para um atelier de unhas reconhecido.</h2>
-      <p>A Rafa começou a fazer unhas aos 13 anos, sem curso e sem recursos. 16 anos depois, construiu um dos ateliers de referência de Lisboa e já formou mais de 144 alunas presencialmente — sempre com o mesmo objetivo: independência financeira através da manicure.</p>
-      <div class="quote">
-        <p>“Não espere as condições perfeitas para começar.”</p>
-        <small>Rafa Mendonça · Instrutora Master · Especialista em Molde F1</small>
+<!-- RAFA -->
+<section class="who" id="sobre">
+  <div class="wrap split">
+    <div class="photo b rv"><img src="sobre.jpg" alt="Rafa Mendonça a trabalhar no atelier" loading="lazy" width="1000" height="1333"></div>
+    <div>
+      <span class="eyebrow rv">Quem a vai formar</span>
+      <h2 class="rv">De Foz do Iguaçu para Lisboa. <em>Da sala de casa para um atelier de referência.</em></h2>
+      <p class="lead rv">A Rafa começou a fazer unhas aos 13 anos, sem curso e sem recursos. 16 anos depois, construiu um dos ateliers de referência de Lisboa e já formou mais de 144 alunas presencialmente, sempre com o mesmo objetivo: independência financeira através da manicure.</p>
+      <div class="facts rv">
+        <div><b>+40 mil</b><span>atendimentos</span></div>
+        <div><b>144</b><span>alunas formadas</span></div>
+        <div><b>16</b><span>anos de ofício</span></div>
       </div>
+      <div class="sig rv">Rafa Mendonça<span>Instrutora Master · Especialista em Molde F1</span></div>
     </div>
   </div>
 </section>
 
-<section class="imersao" id="imersao">
-  <div class="wrap">
-    <div class="imersao-photo reveal">
-      <img loading="lazy" decoding="async" class="par" src="imersao.jpg" alt="Imersão presencial no atelier em Lisboa">
-      <span class="live"><i></i> Presencial · Lisboa</span>
-    </div>
-    <div class="reveal">
-      <span class="label">Experiência intensiva</span>
-      <h2>Imersão Presencial em Lisboa</h2>
-      <p>Um dia intensivo ao lado da Rafa, no atelier em Lisboa: técnica, prática supervisionada e mentoria com profissionais que estão a construir o mesmo caminho.</p>
-      <ul>
-        <li>Turmas reduzidas com acompanhamento individual</li>
-        <li>Demonstração ao vivo e prática supervisionada</li>
-        <li>Certificado Academy Rafa Mendonça</li>
+<!-- IMERSÃO / O QUE INCLUI -->
+<section id="imersao">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow rv">Imersão presencial em Lisboa</span>
+      <h2 class="rv">Não termina <em>no último dia.</em></h2>
+      <p class="lead rv">Prática ao lado da Rafa, no atelier, com turmas reduzidas e acompanhamento direto, e um apoio que continua depois da formação.</p>
+      <ul class="list">
+        <li class="rv"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><div><b>Prática presencial em Lisboa</b><span>Demonstração ao vivo e prática supervisionada, com acompanhamento individual.</span></div></li>
+        <li class="rv"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><div><b>Aulas online incluídas</b><span>Regime b-learning: a prática presencial é completada com aulas que pode rever.</span></div></li>
+        <li class="rv"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><div><b>6 meses de acompanhamento</b><span>Aulas ao vivo para tirar dúvidas e continuar a evoluir.</span></div></li>
+        <li class="rv"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><div><b>Certificado da Academy</b><span>Assinado pela Rafa Mendonça, Instrutora Master.</span></div></li>
       </ul>
-      <a class="btn btn-red" href="/manicure-perfeita-presencial/">Garantir a minha vaga <span class="arr">→</span></a>
+    </div>
+    <div class="photo b rv"><img src="imersao.jpg" alt="Imersão presencial no atelier em Lisboa" loading="lazy" width="1000" height="1333"></div>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section class="who">
+  <div class="wrap">
+    <span class="eyebrow rv">Para quem é</span>
+    <h2 class="rv">Para quem já trabalha, <em>e para quem ainda está a decidir.</em></h2>
+    <div class="two">
+      <div class="box rv"><h3>Já é profissional</h3><p>Quer fechar as lacunas, dominar o molde nas duas técnicas e atender com mais segurança, agilidade e acabamento consistente.</p></div>
+      <div class="box rv" style="--d:.1s"><h3>Anda a pensar entrar na área</h3><p>Está há meses a ponderar. A formação junta tudo num só lugar e dá-lhe o acompanhamento para dar o primeiro passo.</p></div>
     </div>
   </div>
 </section>
 
-<section class="depoimentos" id="depoimentos">
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
   <div class="wrap">
-    <div class="depo-head reveal">
-      <span class="label">Quem já fez, recomenda</span>
-      <h2>Histórias reais de quem passou pela Academy.</h2>
-      <div class="depo-stars" aria-label="Avaliação 5 estrelas no Google">
-        <span class="stars">★★★★★</span>
-        <a class="gl" href="https://share.google/fxIFV4eC5qYmME19b" target="_blank" rel="noopener">Avaliações reais no Google <span class="arr">→</span></a>
+    <span class="eyebrow rv">Quem já fez, recomenda</span>
+    <h2 class="rv">Histórias reais de quem <em>passou pela Academy.</em></h2>
+    <div class="rev-head rv"><span class="stars" aria-label="5 estrelas no Google">★★★★★</span><a href="https://share.google/fxIFV4eC5qYmME19b" target="_blank" rel="noopener">Ver avaliações no Google →</a></div>
+    <div class="revs">
+      <figure class="rev rv"><span class="stars">★★★★★</span><blockquote>Minha experiência foi fantástica, foi um divisor de águas na minha vida. Hoje vejo o quanto isso agregou valor ao meu trabalho.</blockquote><figcaption><b>Joyce Sanches</b><small>Aluna · Google</small></figcaption></figure>
+      <figure class="rev rv" style="--d:.08s"><span class="stars">★★★★★</span><blockquote>Uma ótima experiência, que me levou a ter a minha independência financeira. Só tenho a agradecer à Rafa, muito obrigada por tudo.</blockquote><figcaption><b>Wiliani Ernesto</b><small>Aluna · Google</small></figcaption></figure>
+      <figure class="rev rv"><span class="stars">★★★★★</span><blockquote>Adorei o curso. O conteúdo foi muito completo e bem estruturado. A Rafa explicou todas as técnicas com clareza e esteve sempre disponível para tirar dúvidas.</blockquote><figcaption><b>Audre Angélica</b><small>Aluna · Google</small></figcaption></figure>
+      <figure class="rev rv" style="--d:.08s"><span class="stars">★★★★★</span><blockquote>Foi e será uma experiência maravilhosa. Uma instrutora dedicada e detalhista naquilo que ensina!</blockquote><figcaption><b>Isaque Lucas</b><small>Aluno · Google</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="who" id="galeria">
+  <div class="wrap">
+    <span class="eyebrow rv">Alunas da Academy</span>
+    <h2 class="rv">Quem já passou por aqui <em>saiu com certificado.</em></h2>
+    <p class="lead rv">Mais de 144 alunas formadas. A próxima turma pode ser a sua.</p>
+    <div class="gal">
+      <img class="rv" src="g4.jpg" alt="Turma da Academy com os certificados" loading="lazy" width="800" height="1066">
+      <img class="rv" style="--d:.08s" src="foto6.jpg" alt="Rafa Mendonça a trabalhar com uma aluna" loading="lazy" width="1000" height="1333">
+      <img class="rv" style="--d:.16s" src="foto2.jpg" alt="Turma da Academy no atelier" loading="lazy" width="1000" height="1333">
+      <img class="rv" style="--d:.24s" src="g2.jpg" alt="Aluna com o certificado da Academy" loading="lazy" width="800" height="1066">
+    </div>
+  </div>
+</section>
+
+<!-- COMBO -->
+<section class="combo-sec" id="cursos">
+  <div class="wrap">
+    <span class="eyebrow rv">Oferta especial · só até 31 de dezembro</span>
+    <h2 class="rv">3 cursos pelo preço de 1. <em>Uma só inscrição.</em></h2>
+    <p class="lead rv">Do preparo da unha à construção no molde, em gel e em acrílico. As três técnicas do Método Rafa Mendonça, com prática real e acompanhamento próximo.</p>
+    <div class="cards">
+      <a class="card rv" href="/manicure-perfeita-presencial/">
+        <div class="vis"><img src="curso1.jpg" alt="Manicure Perfeita" loading="lazy" width="900" height="1199"><span class="num">01</span></div>
+        <div class="body"><div class="n">Curso 01</div><h3>Manicure Perfeita</h3><p>A base de todo o trabalho de excelência: preparação, cuticulagem e esmaltação.</p><div class="val"><span>Valor normal</span><s>247€</s></div></div>
+      </a>
+      <a class="card rv" style="--d:.1s" href="/molde-f1-gel/">
+        <div class="vis"><img src="curso2.jpg" alt="Molde F1 no Gel" loading="lazy" width="900" height="1199"><span class="num">02</span></div>
+        <div class="body"><div class="n">Curso 02</div><h3>Molde F1 no Gel</h3><p>Menos tempo em mesa, unhas que duram, com forma e simetria.</p><div class="val"><span>Valor normal</span><s>247€</s></div></div>
+      </a>
+      <a class="card rv" style="--d:.2s" href="/molde-f1-acrilico/">
+        <div class="vis"><img src="curso3.jpg" alt="Molde F1 no Acrílico" loading="lazy" width="900" height="1199"><span class="num">03</span></div>
+        <div class="body"><div class="n">Curso 03</div><h3>Molde F1 no Acrílico</h3><p>Acabamento de atelier em acrílico, com a mesma lógica do molde.</p><div class="val"><span>Valor normal</span><s>247€</s></div></div>
+      </a>
+    </div>
+    <div class="stack rv">
+      <div class="tbl">
+        <div class="row"><div><b>Manicure Perfeita</b><small>Formação presencial</small></div><div class="v">247€</div></div>
+        <div class="row"><div><b>Molde F1 no Gel</b><small>Formação presencial</small></div><div class="v">247€</div></div>
+        <div class="row"><div><b>Molde F1 no Acrílico</b><small>Formação presencial</small></div><div class="v">247€</div></div>
+        <div class="row"><div><b>Aulas online</b><small>Regime b-learning</small></div><div class="v free">Incluído</div></div>
+        <div class="row"><div><b>6 meses de acompanhamento</b><small>Aulas ao vivo para tirar dúvidas</small></div><div class="v free">Incluído</div></div>
+        <div class="row"><div><b>Certificado da Academy</b><small>Assinado pela Rafa Mendonça</small></div><div class="v free">Incluído</div></div>
+        <div class="row tot"><div><b>Valor total em separado</b></div><div class="v">741€</div></div>
+      </div>
+      <div class="buy">
+        <div class="stamp">Poupa<b>494€</b></div>
+        <small>Leva tudo por apenas</small>
+        <div class="price-big"><span data-count-up="247">247</span><sup>€</sup></div>
+        <p>As 3 formações num só combo. Pagamento pelo Klarna, em 3x.</p>
+        <p class="until">O preço especial termina em</p>
+        <div class="count" id="count" aria-label="Tempo que falta para o fim da oferta"><div><b id="cd-d">00</b><span>dias</span></div><div><b id="cd-h">00</b><span>horas</span></div><div><b id="cd-m">00</b><span>min</span></div><div><b id="cd-s">00</b><span>seg</span></div></div>
+        <a class="btn big shine" href="/turma-janeiro/">Ver a próxima turma <span class="arr">→</span></a>
       </div>
     </div>
-    <div class="depo-grid">
-      <figure class="depo reveal">
-        <div class="quote-mark">&ldquo;</div>
-        <blockquote>Minha experiência foi fantástica, foi um divisor de águas na minha vida. Hoje vejo o quanto isso agregou valor ao meu trabalho.</blockquote>
-        <figcaption><strong>Joyce Sanches</strong><small>Aluna · Google Reviews</small></figcaption>
-      </figure>
-      <figure class="depo reveal">
-        <div class="quote-mark">&ldquo;</div>
-        <blockquote>Uma ótima experiência, que me levou a ter a minha independência financeira. Só tenho a agradecer à Rafa, muito obrigada por tudo.</blockquote>
-        <figcaption><strong>Wiliani Ernesto</strong><small>Aluna · Google Reviews</small></figcaption>
-      </figure>
-      <figure class="depo reveal">
-        <div class="quote-mark">&ldquo;</div>
-        <blockquote>Adorei o curso. O conteúdo foi muito completo e bem estruturado. A Rafa explicou todas as técnicas com clareza e esteve sempre disponível para tirar dúvidas.</blockquote>
-        <figcaption><strong>Audre Angélica</strong><small>Aluna · Google Reviews</small></figcaption>
-      </figure>
-      <figure class="depo reveal">
-        <div class="quote-mark">&ldquo;</div>
-        <blockquote>Foi e será uma experiência maravilhosa. Uma instrutora dedicada e detalhista naquilo que ensina!</blockquote>
-        <figcaption><strong>Isaque Lucas</strong><small>Aluno · Google Reviews</small></figcaption>
-      </figure>
-    </div>
+    <p class="alt rv">Prefere fazer só um? Cada curso, em separado, custa 247&nbsp;€.</p>
   </div>
 </section>
 
-<section class="galeria" id="galeria">
+<!-- ONLINE -->
+<section id="online">
   <div class="wrap">
-    <div class="gal-head reveal">
-      <span class="label">Turmas &amp; Resultados</span>
-      <h2>Formações que já aconteceram — e continuam a acontecer.</h2>
-    </div>
-    <div class="gal-grid">
-      <figure class="gal-item reveal"><img src="g1.jpg" alt="Entrega de certificado no atelier" loading="lazy" decoding="async"></figure>
-      <figure class="gal-item reveal"><img src="g2.jpg" alt="Celebração de conclusão de turma" loading="lazy" decoding="async"></figure>
-      <figure class="gal-item reveal"><img src="foto2.jpg" alt="Turma com certificados" loading="lazy" decoding="async"></figure>
-      <figure class="gal-item reveal"><img src="g4.jpg" alt="Turma formada com certificados" loading="lazy" decoding="async"></figure>
-    </div>
-  </div>
-</section>
-
-<section class="cursos" id="cursos">
-  <div class="wrap">
-    <div class="cursos-head reveal">
+    <div class="on-card rv">
       <div>
-        <span class="label">Combo especial</span>
-        <h2>Três cursos. Um só preço.</h2>
-      </div>
-      <p>Quer esteja a começar do zero ou a subir de nível, leve as três técnicas do Método Rafa Mendonça — com prática real e acompanhamento próximo.</p>
-    </div>
-    <div class="combo reveal">
-      <div class="combo-main">
-        <span class="combo-tag">Oferta especial · só até 31 de dezembro</span>
-        <h3>3 cursos pelo preço de 1.</h3>
-        <p>Manicure, gel e acrílico com a Rafa, na mesma formação presencial em Lisboa. Saia a dominar as três técnicas, com acompanhamento e certificado da Academy.</p>
-        <div class="combo-price">
-          <div class="was"><small>Valor total dos 3 cursos</small><s>741 €</s></div>
-          <div class="now"><small>Leva tudo por apenas</small><strong>247 €</strong></div>
-          <div class="save">Poupa 494 €</div>
-        </div>
-        <div class="count" id="count" aria-label="Tempo que falta para o fim da oferta"><div><b id="cd-d">00</b><small>dias</small></div><div><b id="cd-h">00</b><small>horas</small></div><div><b id="cd-m">00</b><small>min</small></div><div><b id="cd-s">00</b><small>seg</small></div></div>
-        <a class="btn btn-red btn-big" href="/turma-janeiro/">Ver a próxima turma <span class="arr">→</span></a>
-        <p class="combo-alt">Prefere fazer só um? Cada curso, em separado, custa 247&nbsp;€.</p>
-      </div>
-      <ul class="combo-list">
-        <li><a href="/manicure-perfeita-presencial/"><img loading="lazy" decoding="async" src="curso1.jpg" alt="Manicure Perfeita"><div><strong>Manicure Perfeita</strong><span>A base de todo o trabalho de excelência</span></div><i>247 €</i></a></li>
-        <li><a href="/molde-f1-gel/"><img loading="lazy" decoding="async" src="curso2.jpg" alt="Molde F1 no Gel"><div><strong>Molde F1 no Gel</strong><span>Menos tempo em mesa, unhas que duram</span></div><i>247 €</i></a></li>
-        <li><a href="/molde-f1-acrilico/"><img loading="lazy" decoding="async" src="curso3.jpg" alt="Molde F1 no Acrílico"><div><strong>Molde F1 no Acrílico</strong><span>Acabamento de atelier em acrílico</span></div><i>247 €</i></a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="online" id="online">
-  <div class="wrap">
-    <div class="online-card reveal">
-      <div class="online-content">
-        <span class="label">Onde quer que esteja</span>
-        <h2>Curso Manicure Perfeita Online</h2>
-        <p>A versão online do curso presencial: aulas gravadas e passo a passo em detalhe, para aprender ao seu ritmo — mesmo com a agenda cheia, entre trabalho e família.</p>
-        <div class="price-row">
-          <span class="price-tag">Apenas <strong>17€</strong></span>
-          <span class="price-note">Acesso imediato</span>
-        </div>
+        <span class="eyebrow">Onde quer que esteja</span>
+        <h2>Curso Manicure Perfeita <em>Online</em></h2>
+        <p class="lead">A versão online do curso presencial: aulas gravadas e passo a passo em detalhe, para aprender ao seu ritmo, mesmo com a agenda cheia.</p>
+        <div class="price"><b>17€</b><span>Acesso imediato</span></div>
         <a class="btn" href="https://academyrafamendonca.com/manicure-perfeita/" target="_blank" rel="noopener">Quero o curso por 17€ <span class="arr">→</span></a>
       </div>
-      <div class="online-photo">
-        <img loading="lazy" decoding="async" src="online.jpg" alt="Rafa Mendonça em gravação de aulas">
-        <img loading="lazy" decoding="async" class="promo" src="promo17.jpg" alt="Curso Manicure Perfeita Online — apenas 17€">
+      <div class="on-img">
+        <img src="online.jpg" alt="Rafa Mendonça em gravação de aulas" loading="lazy" width="1000" height="1500">
+        <img class="promo" src="promo17.jpg" alt="Curso Manicure Perfeita Online, apenas 17€" loading="lazy">
       </div>
     </div>
   </div>
 </section>
 
-<section class="mentoria" id="mentoria">
-  <div class="wrap mentoria-grid">
-    <div class="reveal">
-      <span class="label">Depois do curso</span>
-      <h2>A técnica é o primeiro passo. <span class="red">Agora, aprenda a viver disso.</span></h2>
-      <p>Saber fazer não chega para encher a agenda nem para pagar as contas. Na Mentoria Advance, a Rafa e o Jonas acompanham-na de perto para transformar a técnica num negócio que dá lucro.</p>
-      <div class="final-cta">
-        <a class="btn btn-red" href="https://hubadvance.pt/" target="_blank" rel="noopener">Conhecer a Mentoria Advance <span class="arr">→</span></a>
-      </div>
+<!-- MENTORIA -->
+<section class="who" id="mentoria">
+  <div class="wrap ment">
+    <div>
+      <span class="eyebrow rv">Depois do curso</span>
+      <h2 class="rv">A técnica é o primeiro passo. <em>Agora, aprenda a viver disso.</em></h2>
+      <p class="lead rv">Saber fazer não chega para encher a agenda nem para pagar as contas. Na Mentoria Advance, a Rafa e o Jonas acompanham-na de perto para transformar a técnica num negócio que dá lucro.</p>
+      <a class="btn rv" href="https://hubadvance.pt/" target="_blank" rel="noopener">Conhecer a Mentoria Advance <span class="arr">→</span></a>
     </div>
-    <ol class="reveal">
-      <li><div><strong>Preço que dá lucro</strong><span>Saber quanto ganha em cada atendimento e cobrar o que vale.</span></div></li>
-      <li><div><strong>Agenda organizada</strong><span>Horários definidos, pausas protegidas, sem encaixes de última hora.</span></div></li>
-      <li><div><strong>Clientes que voltam</strong><span>Uma cliente que volta vale mais do que três novas.</span></div></li>
+    <ol>
+      <li class="rv"><div><b>Preço que dá lucro</b><span>Saber quanto ganha em cada atendimento e cobrar o que vale.</span></div></li>
+      <li class="rv" style="--d:.08s"><div><b>Agenda organizada</b><span>Horários definidos, pausas protegidas, sem encaixes de última hora.</span></div></li>
+      <li class="rv" style="--d:.16s"><div><b>Clientes que voltam</b><span>Uma cliente que volta vale mais do que três novas.</span></div></li>
     </ol>
   </div>
 </section>
 
-<section class="final" id="contacto">
-  <div class="wrap">
-    <div class="final-grid reveal">
-      <div>
-        <span class="label">Inscrições abertas</span>
-        <h2>A sua carreira na manicure <span class="red">começa aqui.</span></h2>
-        <p>Mais de 144 alunas já deram este passo. Fale connosco para tirar dúvidas sobre os próximos cursos e a imersão presencial em Lisboa.</p>
-        <div class="final-cta">
-          <a class="btn btn-wa" href="https://wa.me/351961867113" target="_blank" rel="noopener">Falar no WhatsApp <span class="arr">→</span></a>
-          <a class="btn btn-ghost" href="https://www.instagram.com/rafamendoncanails" target="_blank" rel="noopener">Seguir no Instagram</a>
-        </div>
-      </div>
-      <aside class="contact-card">
-        <h3>Informações</h3>
-        <dl>
-          <div><dt>Localização</dt><dd>Atelier Rafa Mendonça<br>Lisboa, Portugal</dd></div>
-          <div><dt>Formações</dt><dd>Presenciais em Lisboa<br>e curso online</dd></div>
-          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/academyrafamendonca" target="_blank" rel="noopener">@academyrafamendonca</a><br><a href="https://www.instagram.com/rafamendoncanails" target="_blank" rel="noopener">@rafamendoncanails</a></dd></div>
-          <div><dt>Certificação</dt><dd>Certificado Academy<br>Rafa Mendonça</dd></div>
-        </dl>
-      </aside>
-    </div>
+<!-- FAQ -->
+<section>
+  <div class="wrap" style="max-width:860px">
+    <span class="eyebrow rv">Dúvidas</span>
+    <h2 class="rv">Perguntas frequentes</h2>
+    <details><summary>Preciso de ter experiência?</summary><p>Não. A formação serve quem já trabalha na área e quem ainda está a decidir se entra. Começamos pela base e evoluímos até ao molde.</p></details>
+    <details><summary>Posso fazer só um dos cursos?</summary><p>Sim. Manicure Perfeita, Molde F1 no Gel e Molde F1 no Acrílico continuam disponíveis em separado, a 247€ cada. Quem aproveitar a oferta especial leva os três pelo preço de um.</p></details>
+    <details><summary>Até quando posso aproveitar o preço de 3 por 1?</summary><p>A oferta especial é válida até 31 de dezembro. Depois, cada curso volta a custar 247€.</p></details>
+    <details><summary>Posso parcelar o pagamento?</summary><p>Sim. Aceitamos pagamento pelo Klarna e pode parcelar em 3x.</p></details>
+    <details><summary>Onde é a formação presencial?</summary><p>No atelier, na Rua Artilharia Um 39A, em Lisboa. A página da próxima turma tem sempre as datas atualizadas.</p></details>
+    <details><summary>E se eu não puder ir a Lisboa?</summary><p>Pode fazer o curso Manicure Perfeita Online, com aulas gravadas e acesso imediato, por 17€.</p></details>
   </div>
 </section>
 
+<!-- FINAL -->
+<section class="final" id="contacto">
+  <div class="wrap">
+    <span class="eyebrow rv">Inscrições abertas</span>
+    <h2 class="rv">A sua carreira na manicure <em>começa aqui.</em></h2>
+    <p class="lead rv">Mais de 144 alunas já deram este passo. Fale connosco para tirar dúvidas sobre os próximos cursos e a imersão presencial em Lisboa.</p>
+    <div class="acts rv">
+      <a class="btn big" href="https://wa.me/351961867113" target="_blank" rel="noopener">Falar no WhatsApp <span class="arr">→</span></a>
+      <a class="btn big ghost" href="https://www.instagram.com/rafamendoncanails" target="_blank" rel="noopener">Seguir no Instagram</a>
+    </div>
+    <p class="where">Rua Artilharia Um 39A, Lisboa · <a href="https://www.google.com/maps/search/?api=1&query=Rua+Artilharia+Um+39A+Lisboa" target="_blank" rel="noopener">Ver no mapa</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <img src="logo-rm-claro.png" alt="RM" width="45" height="56">
+        <p>Formações de unhas em Lisboa, com acompanhamento e certificado da Academy Rafa Mendonça.</p>
+      </div>
+      <div class="ft-col"><h4>Cursos</h4><p><a href="/manicure-perfeita-presencial/">Manicure Perfeita</a></p><p><a href="/molde-f1-gel/">Molde F1 no Gel</a></p><p><a href="/molde-f1-acrilico/">Molde F1 no Acrílico</a></p></div>
+      <div class="ft-col"><h4>Local</h4><p>Rua Artilharia Um 39A<br>Lisboa</p><p><a href="https://www.google.com/maps/search/?api=1&query=Rua+Artilharia+Um+39A+Lisboa" target="_blank" rel="noopener">Ver no mapa</a></p></div>
+      <div class="ft-col"><h4>Contacto</h4><p><a href="https://wa.me/351961867113" target="_blank" rel="noopener">WhatsApp</a></p><p><a href="https://www.instagram.com/rafamendoncanails" target="_blank" rel="noopener">@rafamendoncanails</a></p><p><a href="https://www.instagram.com/academyrafamendonca" target="_blank" rel="noopener">@academyrafamendonca</a></p></div>
+    </div>
+    <div class="ft-bot"><span>© 2026 Academy Rafa Mendonça. Todos os direitos reservados.</span><span>Desenvolvido por Hub Advance Solutions</span></div>
+  </div>
+</footer>
 
 <div class="exit" id="exit" role="dialog" aria-modal="true" aria-labelledby="exit-t" hidden>
   <div class="exit-box">
     <button class="exit-x" type="button" aria-label="Fechar">×</button>
-    <span class="combo-tag">Antes de sair</span>
+    <span class="tag">Antes de sair</span>
     <h2 id="exit-t">Curso Manicure Perfeita Online</h2>
     <p>As aulas gravadas e o passo a passo do curso presencial, para aprender ao seu ritmo, mesmo com a agenda cheia. Acesso imediato.</p>
-    <div class="combo-price">
-      <div class="now"><small>Apenas</small><strong>17 €</strong></div>
-    </div>
-    <a class="btn btn-red btn-big" href="https://academyrafamendonca.com/manicure-perfeita/">Quero o curso por 17 € <span class="arr">→</span></a>
+    <div class="px"><small>Apenas</small><strong>17 €</strong></div>
+    <a class="btn inv big" href="https://academyrafamendonca.com/manicure-perfeita/">Quero o curso por 17 € <span class="arr">→</span></a>
   </div>
 </div>
 
 <a class="sticky-cta" href="/turma-janeiro/">Ver o combo · 247 € <span class="arr">→</span></a>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a class="brand" href="#topo" aria-label="Academy Rafa Mendonça"><img class="logo-rm" src="logo-rm.png" alt="" width="40" height="49"><span class="wordmark">Academy<br>Rafa Mendonça</span></a>
-        <p>Formação profissional em manicure com o Método Rafa Mendonça — 16 anos de experiência ao serviço da sua independência.</p>
-      </div>
-      <nav class="foot-col" aria-label="Formações">
-        <h4>Formações</h4>
-        <a href="/manicure-perfeita-presencial/">Manicure Perfeita</a>
-        <a href="/molde-f1-gel/">Molde F1 no Gel</a>
-        <a href="/molde-f1-acrilico/">Molde F1 no Acrílico</a>
-        <a href="#imersao">Imersão em Lisboa</a>
-        <a href="#online">Curso Online</a>
-      </nav>
-      <nav class="foot-col" aria-label="Academy">
-        <h4>Academy</h4>
-        <a href="#sobre">Sobre a Rafa</a>
-        <a href="#mentoria">Mentoria Advance</a>
-        <a href="#contacto">Contactos</a>
-        <a href="https://www.instagram.com/academyrafamendonca" target="_blank" rel="noopener">Instagram</a>
-      </nav>
-    </div>
-    <div class="foot-bottom">
-      <p>© 2026 Academy Rafa Mendonça · Lisboa, Portugal · Todos os direitos reservados</p>
-      <p>Desenvolvido por Hub Advance Solutions</p>
-    </div>
-  </div>
-</footer>
-
 <script>
-const io = new IntersectionObserver((es)=>{
-  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
-},{threshold:.1});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script>
-<script>
+document.documentElement.classList.add('js');
 (function(){
-  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
-  var bar=document.querySelector('.progress i'),hdr=document.querySelector('header'),
-      hero=document.querySelector('.hero'),heroImg=document.querySelector('.hero-img'),
-      heroText=document.querySelector('.hero-text'),sticky=document.querySelector('.sticky-cta'),
-      pars=[].slice.call(document.querySelectorAll('.par')),cursosEl=document.getElementById('cursos');
-  // atraso escalonado nos grupos
-  document.querySelectorAll('.cursos-grid,.depo-grid,.gal-grid').forEach(function(g){
-    [].forEach.call(g.children,function(c,i){c.style.setProperty('--d',(i*0.12)+'s')});
-  });
-  // contadores
-  function count(el){
-    var end=+el.dataset.count;if(reduce){el.textContent=end;return}
-    var t0=performance.now(),dur=1400;
-    (function f(t){var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=Math.round(end*e);if(k<1)requestAnimationFrame(f)})(t0);
-  }
-  var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);co.unobserve(e.target)}})},{threshold:.6});
-  document.querySelectorAll('[data-count]').forEach(function(el){co.observe(el)});
-  // scroll
-  var ticking=false;
-  function onScroll(){
-    var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
-    bar.style.transform='scaleX('+(h>0?y/h:0)+')';
-    hdr.classList.toggle('scrolled',y>40);
-    if(sticky&&cursosEl)sticky.classList.toggle('show',y>cursosEl.offsetTop-innerHeight*.6);
-    if(!reduce){
-      if(y<innerHeight*1.2){
-        heroImg.style.setProperty('--py',(y*.18)+'px');
-        heroText.style.setProperty('--ty',(y*-.10)+'px');
-        heroText.style.setProperty('--op',Math.max(0,1-y/(innerHeight*.9)));
-      }
-      pars.forEach(function(p){
-        var r=p.parentElement.getBoundingClientRect();
-        if(r.bottom<0||r.top>innerHeight)return;
-        p.style.setProperty('--py',((r.top+r.height/2-innerHeight/2)*-.06)+'px');
-      });
-    }
-    ticking=false;
-  }
-  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
-  addEventListener('resize',onScroll);onScroll();
-  // secção ativa no menu
-  var links={};document.querySelectorAll('.nav ul a').forEach(function(a){links[a.getAttribute('href')]=a});
-  var so=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(e.isIntersecting){Object.keys(links).forEach(function(k){links[k].classList.remove('act')});var l=links['#'+e.target.id];if(l)l.classList.add('act')}
-  })},{rootMargin:'-45% 0px -50% 0px'});
-  ['imersao','cursos','online','depoimentos','galeria','sobre'].forEach(function(id){var el=document.getElementById(id);if(el)so.observe(el)});
-  if(reduce||!fine)return;
-  // brilho que segue o rato
-  var glow=document.querySelector('.glow'),gx=0,gy=0,cx=0,cy=0;
-  addEventListener('mousemove',function(e){gx=e.clientX;gy=e.clientY;glow.classList.add('on')},{passive:true});
-  (function loop(){cx+=(gx-cx)*.08;cy+=(gy-cy)*.08;glow.style.transform='translate3d('+cx+'px,'+cy+'px,0)';requestAnimationFrame(loop)})();
-  // hero: orbe reage ao rato
-  var orb=document.querySelector('.hero-orb');
-  hero.addEventListener('mousemove',function(e){
-    var r=hero.getBoundingClientRect(),nx=(e.clientX-r.left)/r.width-.5,ny=(e.clientY-r.top)/r.height-.5;
-    orb.style.setProperty('--ox',(nx*-40)+'px');orb.style.setProperty('--oy',(ny*-30)+'px');
-  });
-  // cartões: inclinação + luz
-  document.querySelectorAll('.curso').forEach(function(c){
-    c.addEventListener('mousemove',function(e){
-      var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-      c.style.setProperty('--ry',((x-.5)*7)+'deg');c.style.setProperty('--rx',((.5-y)*7)+'deg');
-      c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%');
-    });
-    c.addEventListener('mouseleave',function(){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')});
-  });
-  // botões magnéticos
-  document.querySelectorAll('.btn-red,.btn-wa').forEach(function(b){
-    b.addEventListener('mousemove',function(e){
-      var r=b.getBoundingClientRect();
-      b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)';
-    });
-    b.addEventListener('mouseleave',function(){b.style.transform=''});
-  });
-})();
-</script>
-<script>
-(function(){
-  var end=new Date('2026-12-31T23:59:59Z').getTime(),box=document.getElementById('count');
-  if(!box)return;
+  var hd=document.getElementById('hd'),st=document.querySelector('.sticky-cta'),cur=document.getElementById('cursos');
+  function sc(){var y=scrollY;hd.classList.toggle('solid',y>30);
+    if(st&&cur){var t=cur.offsetTop-innerHeight*.6,b=cur.offsetTop+cur.offsetHeight-innerHeight*.4;st.classList.toggle('show',y>t&&y<b)}}
+  sc();addEventListener('scroll',sc,{passive:true});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var el=e.target,to=+el.getAttribute('data-count-up');if(rm){el.textContent=to;return}
+    var t0=performance.now(),d=1400;(function f(t){var k=Math.min(1,(t-t0)/d),v=1-Math.pow(1-k,3);el.textContent=Math.round(to*v);if(k<1)requestAnimationFrame(f)})(t0)})},{threshold:.5});
+  document.querySelectorAll('[data-count-up]').forEach(function(el){cio.observe(el)});
+  var END=new Date('2026-12-31T23:59:59Z').getTime(),box=document.getElementById('count');
   function pad(n){return String(n).padStart(2,'0')}
-  function tick(){
-    var d=end-Date.now();
-    if(d<=0){box.style.display='none';return}
-    document.getElementById('cd-d').textContent=pad(Math.floor(d/864e5));
-    document.getElementById('cd-h').textContent=pad(Math.floor(d%864e5/36e5));
-    document.getElementById('cd-m').textContent=pad(Math.floor(d%36e5/6e4));
-    document.getElementById('cd-s').textContent=pad(Math.floor(d%6e4/1e3));
-  }
-  tick();setInterval(tick,1000);
+  function tick(){var d=END-Date.now();if(d<=0){if(box)box.style.display='none';return}
+    document.getElementById('cd-d').textContent=pad(Math.floor(d/864e5));document.getElementById('cd-h').textContent=pad(Math.floor(d%864e5/36e5));
+    document.getElementById('cd-m').textContent=pad(Math.floor(d%36e5/6e4));document.getElementById('cd-s').textContent=pad(Math.floor(d%6e4/1e3))}
+  if(box){tick();setInterval(tick,1000)}
 })();
 </script>
 <script>
@@ -1183,9 +614,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   m.querySelector('.exit-x').addEventListener('click',close);
   m.addEventListener('click',function(e){if(e.target===m)close()});
   addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)close()});
-  // computador: o rato sai pela parte de cima da janela
   document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0)open()});
-  // telemóvel: sobe depressa depois de já ter visto parte da página
   var lastY=scrollY,lastT=Date.now();
   addEventListener('scroll',function(){
     var y=scrollY,t=Date.now(),dy=lastY-y,dt=t-lastT;
@@ -1199,7 +628,7 @@ document.addEventListener('click', function(e){
   var a = e.target.closest('a');
   if(!a || typeof fbq==='undefined') return;
   var href = a.getAttribute('href') || '';
-  if(href.indexOf('pay.hotmart.com') > -1 || href.indexOf('manicure-perfeita') > -1){
+  if(href.indexOf('pay.hotmart.com') > -1 || href.indexOf('manicure-perfeita/') > -1 && href.indexOf('presencial') < 0){
     fbq('track','InitiateCheckout',{content_name:'Curso Manicure Perfeita Online',value:17,currency:'EUR'});
   } else if(href.indexOf('wa.me') > -1){
     fbq('track','Lead',{content_name:'Contacto WhatsApp'});
