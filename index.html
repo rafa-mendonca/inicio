@@ -423,6 +423,38 @@ h2{font-size:clamp(32px,4.6vw,56px)}
 .hero h1 .ln::after{content:" "}
 @media(min-width:901px){.hero h1{font-size:clamp(32px,3.3vw,48px)}}
 @media(min-width:901px){.hero h1{font-size:clamp(34px,3.9vw,58px)}.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+
+/* colorimetria: foto fundida com o bordô */
+@media(min-width:901px){
+.hero .pimg{-webkit-mask-image:radial-gradient(ellipse 52% 62% at 56% 46%,#000 52%,rgba(0,0,0,.55) 74%,transparent 100%);mask-image:radial-gradient(ellipse 52% 62% at 56% 46%,#000 52%,rgba(0,0,0,.55) 74%,transparent 100%);-webkit-mask-composite:source-over;mask-composite:add}
+}
+.hero .pimg img{filter:saturate(.88) contrast(1.05) brightness(.97)}
+.hero .pimg::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(79,19,27,.35),rgba(79,19,27,0) 30%,rgba(79,19,27,0) 70%,rgba(79,19,27,.55));mix-blend-mode:multiply}
+@media(max-width:900px){.hero .pimg{-webkit-mask-image:linear-gradient(to bottom,#000 50%,transparent 100%),radial-gradient(ellipse 80% 90% at 50% 40%,#000 60%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 50%,transparent 100%),radial-gradient(ellipse 80% 90% at 50% 40%,#000 60%,transparent 100%);mask-composite:intersect}}
+.hero{background:radial-gradient(900px 600px at 80% 35%,rgba(241,236,230,.07),transparent 70%),var(--bg)}
+
+/* acabamento: menos "cara de template" */
+:root{--r-out:16px;--pad:5px}
+.eyebrow{text-transform:none;letter-spacing:.02em;font-size:15px;font-weight:500;color:var(--gold)}
+.eyebrow::before{display:none}
+.combo-sec .eyebrow{border:0;background:none;padding:0}
+.combo-sec .eyebrow::before{display:inline-block;content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 1.8s infinite}
+.photo::before,.buy::before{display:none}
+.buy::after{display:none}
+.buy{background:#F1ECE6;box-shadow:none;border:1px solid var(--gold)}
+.stamp{animation:none;transform:none;border-radius:8px;width:auto;height:auto;padding:10px 14px;flex-direction:row;gap:8px}
+.stamp b{margin:0;font-size:18px}
+.ticker-t span::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#4F131B;margin-left:68px;vertical-align:middle;opacity:1}
+.card,.tbl,.prog .p,.two .box,.rev,.list li,.facts div,.acad-cards div,.ment li,.on-card{border-radius:12px}
+.gal img{border-radius:10px}
+.btn{letter-spacing:.06em;text-transform:none;font-size:15px;font-weight:700;padding:17px 28px}
+.btn.big{font-size:16px}
+.btn .arr{display:none}
+.proof span,.facts span,.card .n,.card .val,.row .v.free,.until,.count span,.gb-top,.sig span,.livebadge{text-transform:none;letter-spacing:.02em;font-size:13px}
+.wordmark{letter-spacing:.14em}
+.nav ul a{text-transform:none;letter-spacing:.02em;font-size:15px}
+.card .num,.prog .p span{display:none}
+.card .vis::after{background:linear-gradient(180deg,transparent 55%,rgba(58,14,20,.55))}
 </style>
 <!-- Meta Pixel Code -->
 <script>
