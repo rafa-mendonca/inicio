@@ -526,6 +526,56 @@ footer{border-top:1px solid var(--line);padding:64px 0 0}
 .combo-list span{font-size:.82rem;color:var(--muted);line-height:1.4;display:block}
 .combo-list i{font-style:normal;font-family:'Archivo',sans-serif;font-weight:700;font-size:.9rem;color:var(--muted);text-decoration:line-through;text-decoration-color:var(--red);padding-right:6px}
 @media(max-width:960px){.combo{grid-template-columns:1fr}.combo-main{padding:40px 28px 24px}.combo-list{padding:0 20px 28px}.combo-list a{grid-template-columns:72px 1fr}.combo-list img{width:72px;height:72px}.combo-list i{display:none}}
+
+/* destaque da oferta */
+.topbar{padding:13px 20px;background:linear-gradient(90deg,var(--red-deep),var(--red),var(--red-deep));background-size:200% 100%;animation:shine 6s linear infinite}
+.topbar .tb-text s{opacity:.75}
+@keyframes shine{to{background-position:200% 0}}
+.hero-offer{display:inline-flex;align-items:center;gap:14px;margin:0 0 26px;padding:8px 18px 8px 8px;border:1px solid rgba(232,35,46,.55);border-radius:999px;background:rgba(232,35,46,.10);backdrop-filter:blur(6px);
+  opacity:0;transform:translateY(18px);animation:fadeup .9s cubic-bezier(.2,.8,.2,1) .45s forwards;transition:background .3s,border-color .3s}
+.hero-offer:hover{background:rgba(232,35,46,.2);border-color:var(--red)}
+.hero-offer b{font-family:'Archivo',sans-serif;font-weight:800;font-size:.64rem;text-transform:uppercase;letter-spacing:.18em;background:var(--red);color:#fff;border-radius:999px;padding:8px 14px}
+.hero-offer span{font-size:.92rem;color:var(--muted)}
+.hero-offer span strong{font-family:'Archivo',sans-serif;font-weight:900;color:var(--text);font-size:1.05rem}
+.hero-offer span s{color:var(--muted);opacity:.7;margin-left:4px}
+.hero-offer i{font-style:normal;color:var(--red);transition:transform .25s}
+.hero-offer:hover i{transform:translateX(4px)}
+.combo{border-color:rgba(232,35,46,.55);box-shadow:0 0 0 1px rgba(232,35,46,.25),0 40px 120px rgba(232,35,46,.18);background:linear-gradient(135deg,#2a0f12 0%,var(--surface2) 45%)}
+.combo::after{content:"";position:absolute;inset:-1px;border-radius:28px;padding:1px;pointer-events:none;
+  background:conic-gradient(from var(--ang,0deg),transparent 0 70%,var(--red) 85%,transparent);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:ang 6s linear infinite}
+@property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
+@keyframes ang{to{--ang:360deg}}
+.combo-main h3{font-size:clamp(2.4rem,5vw,3.8rem)}
+.combo-price strong{font-size:clamp(4rem,8.5vw,6.2rem);color:#fff}
+.combo-price .save{align-self:center;font-family:'Archivo',sans-serif;font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:#fff;background:var(--red);border-radius:12px;padding:10px 16px;transform:rotate(-3deg)}
+.count{display:flex;gap:10px;margin:0 0 28px}
+.count div{min-width:68px;text-align:center;padding:12px 8px 10px;border:1px solid var(--line);border-radius:14px;background:rgba(11,10,9,.6)}
+.count b{display:block;font-family:'Archivo',sans-serif;font-weight:900;font-size:1.7rem;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.count small{display:block;margin-top:6px;font-family:'Archivo',sans-serif;font-weight:600;font-size:.58rem;text-transform:uppercase;letter-spacing:.2em;color:var(--muted)}
+.btn-big{padding:20px 40px;font-size:.9rem;animation:pulsebtn 2.6s ease-in-out infinite}
+@keyframes pulsebtn{0%,100%{box-shadow:0 0 0 0 rgba(232,35,46,.5)}50%{box-shadow:0 0 0 14px rgba(232,35,46,0)}}
+@media(max-width:640px){.topbar .tb-text{text-align:center}.hero-offer{flex-wrap:wrap;border-radius:22px}.count div{min-width:60px}}
+@media(prefers-reduced-motion:reduce){.topbar,.combo::after,.btn-big{animation:none}.hero-offer{animation:none;opacity:1;transform:none}}
+
+/* pop-up de saída */
+.exit{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(5,4,4,.78);backdrop-filter:blur(8px);opacity:0;transition:opacity .35s ease}
+.exit[hidden]{display:none}
+.exit.show{opacity:1}
+.exit-box{position:relative;width:100%;max-width:560px;padding:44px 44px 36px;border-radius:26px;border:1px solid rgba(232,35,46,.55);
+  background:linear-gradient(145deg,#2a0f12,var(--surface2) 55%);box-shadow:0 40px 120px rgba(232,35,46,.25);
+  transform:translateY(24px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.exit.show .exit-box{transform:none}
+.exit-box h2{font-size:clamp(2rem,5vw,2.8rem);font-weight:900;line-height:1.02;letter-spacing:-.03em;text-transform:uppercase;margin:18px 0 14px}
+.exit-box>p{color:var(--muted);margin-bottom:24px}
+.exit-box .combo-price strong{font-size:clamp(3.4rem,10vw,4.6rem)}
+.exit-box .btn{width:100%;justify-content:center}
+.exit-x{position:absolute;right:16px;top:12px;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:var(--text);font-size:1.5rem;line-height:1;cursor:pointer;transition:background .2s}
+.exit-x:hover{background:rgba(255,255,255,.18)}
+.exit-wa{display:block;text-align:center;margin-top:16px;font-size:.84rem;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px;width:max-content;margin-left:auto;margin-right:auto}
+.exit-wa:hover{color:var(--text)}
+@media(max-width:520px){.exit-box{padding:36px 24px 28px}}
+@media(prefers-reduced-motion:reduce){.exit,.exit-box{transition:none}}
 /* ===== movimento e efeitos (2026-12) ===== */
 .progress{position:fixed;left:0;right:0;top:0;height:3px;z-index:100;pointer-events:none}
 .progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--red),var(--rose));transform:scaleX(0);transform-origin:left;will-change:transform}
@@ -645,12 +695,6 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
 <div class="progress" aria-hidden="true"><i></i></div>
 <div class="glow" aria-hidden="true"></div>
 
-<a class="topbar" href="https://academyrafamendonca.com/manicure-perfeita/" target="_blank" rel="noopener">
-  <span class="tb-pill">Novo</span>
-  <span class="tb-text">Curso Manicure Perfeita Online por apenas <strong>17€</strong> — acesso imediato</span>
-  <span class="tb-cta">Garantir agora <span class="arr">→</span></span>
-</a>
-
 <header>
   <div class="wrap nav">
     <a class="brand" href="#topo" aria-label="Academy Rafa Mendonça"><img class="logo-full" src="logo-rafaela.png" alt="Rafaela Mendonça — Academy Rafa Mendonça"></a>
@@ -672,9 +716,10 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="hero-text reveal">
       <h1 class="split"><span class="ln"><span>O Método</span></span> <span class="ln"><span class="red">Rafa</span></span> <span class="ln"><span class="red">Mendonça</span></span></h1>
+      <a class="hero-offer" href="#cursos"><b>Combo especial</b><span>3 cursos por <strong>247 €</strong> <s>741 €</s></span><i>→</i></a>
       <p class="lead">Para quem quer viver da manicure e conquistar a sua independência financeira. 16 anos de experiência num método comprovado — da cuticulagem perfeita ao Molde F1.</p>
       <div class="hero-cta">
-        <a class="btn btn-red" href="#cursos">Ver os cursos <span class="arr">→</span></a>
+        <a class="btn btn-red" href="#cursos">Ver o combo especial <span class="arr">→</span></a>
         <a class="btn btn-ghost" href="#imersao">Imersão em Lisboa</a>
       </div>
       <div class="hero-proof">
@@ -705,14 +750,16 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
     </div>
     <div class="combo reveal">
       <div class="combo-main">
-        <span class="combo-tag">Preço especial até 31 de dezembro</span>
+        <span class="combo-tag">Oferta especial · só até 31 de dezembro</span>
         <h3>3 cursos pelo preço de 1.</h3>
         <p>Manicure, gel e acrílico com a Rafa, na mesma formação presencial em Lisboa. Saia a dominar as três técnicas, com acompanhamento e certificado da Academy.</p>
         <div class="combo-price">
           <div class="was"><small>Valor total dos 3 cursos</small><s>741 €</s></div>
           <div class="now"><small>Leva tudo por apenas</small><strong>247 €</strong></div>
+          <div class="save">Poupa 494 €</div>
         </div>
-        <a class="btn btn-red" href="/turma-janeiro/">Ver a próxima turma <span class="arr">→</span></a>
+        <div class="count" id="count" aria-label="Tempo que falta para o fim da oferta"><div><b id="cd-d">00</b><small>dias</small></div><div><b id="cd-h">00</b><small>horas</small></div><div><b id="cd-m">00</b><small>min</small></div><div><b id="cd-s">00</b><small>seg</small></div></div>
+        <a class="btn btn-red btn-big" href="/turma-janeiro/">Ver a próxima turma <span class="arr">→</span></a>
         <p class="combo-alt">Prefere fazer só um? Cada curso, em separado, custa 247&nbsp;€.</p>
       </div>
       <ul class="combo-list">
@@ -875,7 +922,23 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
   </div>
 </section>
 
-<a class="sticky-cta" href="https://wa.me/351961867113" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">Reservar a minha vaga <span class="arr">→</span></a>
+
+<div class="exit" id="exit" role="dialog" aria-modal="true" aria-labelledby="exit-t" hidden>
+  <div class="exit-box">
+    <button class="exit-x" type="button" aria-label="Fechar">×</button>
+    <span class="combo-tag">Antes de sair · oferta especial</span>
+    <h2 id="exit-t">3 cursos pelo preço de 1.</h2>
+    <p>Manicure Perfeita, Molde F1 no Gel e Molde F1 no Acrílico, na mesma formação presencial em Lisboa. Só até 31 de dezembro.</p>
+    <div class="combo-price">
+      <div class="was"><small>Valor total</small><s>741 €</s></div>
+      <div class="now"><small>Leva tudo por apenas</small><strong>247 €</strong></div>
+    </div>
+    <a class="btn btn-red btn-big" href="/turma-janeiro/">Quero o combo <span class="arr">→</span></a>
+    <a class="exit-wa" href="https://wa.me/351961867113?text=Ol%C3%A1%21%20Quero%20o%20combo%20dos%203%20cursos%20por%20247%E2%82%AC" target="_blank" rel="noopener">Ou fale connosco no WhatsApp</a>
+  </div>
+</div>
+
+<a class="sticky-cta" href="https://wa.me/351961867113?text=Ol%C3%A1%21%20Quero%20o%20combo%20dos%203%20cursos%20por%20247%E2%82%AC" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">Quero o combo por 247 € <span class="arr">→</span></a>
 
 <footer>
   <div class="wrap">
@@ -990,6 +1053,54 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
     });
     b.addEventListener('mouseleave',function(){b.style.transform=''});
   });
+})();
+</script>
+<script>
+(function(){
+  var end=new Date('2026-12-31T23:59:59Z').getTime(),box=document.getElementById('count');
+  if(!box)return;
+  function pad(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var d=end-Date.now();
+    if(d<=0){box.style.display='none';return}
+    document.getElementById('cd-d').textContent=pad(Math.floor(d/864e5));
+    document.getElementById('cd-h').textContent=pad(Math.floor(d%864e5/36e5));
+    document.getElementById('cd-m').textContent=pad(Math.floor(d%36e5/6e4));
+    document.getElementById('cd-s').textContent=pad(Math.floor(d%6e4/1e3));
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+<script>
+(function(){
+  var m=document.getElementById('exit');if(!m)return;
+  var KEY='rm_exit_combo',shown=false,armed=false,lastFocus=null;
+  function seen(){try{return sessionStorage.getItem(KEY)==='1'}catch(e){return false}}
+  function mark(){try{sessionStorage.setItem(KEY,'1')}catch(e){}}
+  if(seen())return;
+  setTimeout(function(){armed=true},8000);
+  function open(){
+    if(shown||!armed)return;shown=true;mark();lastFocus=document.activeElement;
+    m.hidden=false;requestAnimationFrame(function(){m.classList.add('show')});
+    var b=m.querySelector('.btn');if(b)b.focus({preventScroll:true});
+    if(window.fbq)fbq('trackCustom','ExitPopupView');
+  }
+  function close(){
+    m.classList.remove('show');setTimeout(function(){m.hidden=true},350);
+    if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true});
+  }
+  m.querySelector('.exit-x').addEventListener('click',close);
+  m.addEventListener('click',function(e){if(e.target===m)close()});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)close()});
+  // computador: o rato sai pela parte de cima da janela
+  document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0)open()});
+  // telemóvel: sobe depressa depois de já ter visto parte da página
+  var lastY=scrollY,lastT=Date.now();
+  addEventListener('scroll',function(){
+    var y=scrollY,t=Date.now(),dy=lastY-y,dt=t-lastT;
+    if(y>innerHeight*1.5&&dy>0&&dt<200&&dy>60&&matchMedia('(hover:none)').matches)open();
+    lastY=y;lastT=t;
+  },{passive:true});
 })();
 </script>
 <script>
