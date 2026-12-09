@@ -28,7 +28,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Bodoni+Moda:ital,wght@0,500;1,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --cream:#F1ECE6;--bord:#4F131B;--bord-d:#3A0E14;
@@ -390,6 +390,38 @@ footer{background:var(--bg);border-top:1px solid var(--line)}
 @media(max-width:900px){.hero .photo{max-width:none}.hero .photo img{aspect-ratio:4/4.6}.hero .pimg{-webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);mask-image:linear-gradient(to bottom,#000 55%,transparent 100%)}.hero .gbadge{left:12px;bottom:8%}}
 .gb-metodo{font:italic 500 30px/1.05 var(--serif);margin:12px 0 14px;letter-spacing:-.01em}
 @media(max-width:900px){.gb-metodo{font-size:24px}}
+
+/* ===== mesma tipografia das outras páginas (Archivo + Inter) ===== */
+:root{--serif:'Archivo','Inter',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif}
+body{font-family:var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:800;letter-spacing:-.02em;line-height:1.05}
+h1 em,h2 em,h3 em,.em,.sig,.gb-metodo,.rev blockquote{font-style:normal}
+h1 em,h2 em,h3 em{color:var(--gold)}
+h2{font-size:clamp(32px,4.6vw,56px)}
+.hero h1{font-size:clamp(34px,4.1vw,60px);font-weight:900}
+.combo-sec h2{font-size:clamp(40px,6.4vw,92px);font-weight:900;line-height:.98}
+.proof b,.facts b,.price-big,.count b,.on-card .price b,.exit-box .px strong,.card .num,.prog .p span,.ment li::before,.row .v,.card .val s,.gb-num b{font-weight:800}
+.card h3,.prog h3,.two h3{font-weight:800}
+.list b,.row b,.rev blockquote,.sig,summary,.gb-metodo{font-weight:700}
+.rev blockquote{font-size:17.5px;font-weight:500;line-height:1.6}
+.sig{font-size:20px}
+.gb-metodo{font-size:24px;font-weight:800;letter-spacing:-.01em}
+.prog .p span,.card .num{-webkit-text-stroke-width:1.5px}
+.eyebrow,.wordmark,.btn,.nav ul a,.proof span,.facts span{font-family:var(--sans)}
+.btn{font-family:'Archivo','Inter',sans-serif;font-weight:700;letter-spacing:.14em}
+/* academy */
+.academy{background:var(--bg);padding-bottom:clamp(40px,6vw,72px)}
+.acad-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:start;margin-top:8px}
+.acad-cards{display:grid;gap:12px}
+.acad-cards div{padding:20px 24px;border-radius:20px;background:rgba(241,236,230,.07);border:1px solid var(--line)}
+.acad-cards b{display:block;font:800 19px 'Archivo','Inter',sans-serif}
+.acad-cards span{font-size:15.5px;color:var(--muted)}
+@media(max-width:900px){.acad-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(34px,3.9vw,56px);text-wrap:balance}
+.hero h1 .ln{display:inline;white-space:normal}
+.hero h1 .ln>span{display:inline;transform:none!important;animation:none!important}
+.hero h1 .ln::after{content:" "}
+@media(min-width:901px){.hero h1{font-size:clamp(32px,3.3vw,48px)}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -415,6 +447,7 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
   <div class="wrap nav">
     <a class="brand" href="#topo" aria-label="Academy Rafa Mendonça"><img src="logo-rm-claro.png" alt="" width="40" height="49"><span class="wordmark">Academy<br>Rafa Mendonça</span></a>
     <ul>
+      <li><a href="#academy">A Academy</a></li>
       <li><a href="#sobre">A Rafa</a></li>
       <li><a href="#imersao">Imersão</a></li>
       <li><a href="#metodo">Método</a></li>
@@ -432,7 +465,7 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
   <div class="hero-grid">
     <div>
       <h1><span class="ln"><span style="--i:0">Para quem quer viver</span></span><span class="ln"><span style="--i:1">da manicure e conquistar</span></span><span class="ln"><span style="--i:2">a sua <em>independência</em></span></span><span class="ln"><span style="--i:3"><em>financeira.</em></span></span></h1>
-      <p class="lead">16 anos de experiência num método comprovado, da cuticulagem perfeita ao Molde F1.</p>
+      <p class="lead">Academy Rafa Mendonça: 16 anos de experiência num método comprovado, da cuticulagem perfeita ao Molde F1.</p>
     </div>
     <div class="photo">
       <div class="pimg"><img src="hero.jpg" alt="Rafa Mendonça, instrutora da Academy Rafa Mendonça" width="1300" height="1611" fetchpriority="high"><i class="sweep"></i></div>
@@ -451,12 +484,28 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
   </div>
 </section>
 
+<!-- ACADEMY -->
+<section class="academy" id="academy">
+  <div class="wrap">
+    <span class="eyebrow rv">A Academy Rafa Mendonça</span>
+    <h2 class="rv">A escola de manicure <em>da Rafa, em Lisboa.</em></h2>
+    <div class="acad-grid">
+      <p class="lead rv">A Academy Rafa Mendonça nasceu dentro do atelier da Rafa, para ensinar o que ela faz todos os dias com as clientes. Formações presenciais em Lisboa e curso online, com o Método Rafa Mendonça, acompanhamento depois do curso e certificado da Academy.</p>
+      <div class="acad-cards">
+        <div class="rv"><b>Presencial</b><span>Formações no atelier, em Lisboa, com turmas reduzidas.</span></div>
+        <div class="rv" style="--d:.08s"><b>Online</b><span>Curso Manicure Perfeita para aprender ao seu ritmo.</span></div>
+        <div class="rv" style="--d:.16s"><b>Certificado</b><span>Assinado pela Rafa Mendonça, Instrutora Master.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- RAFA -->
 <section class="who" id="sobre">
   <div class="wrap split">
     <div class="photo b rv"><img src="sobre.jpg" alt="Rafa Mendonça a trabalhar no atelier" loading="lazy" width="1000" height="1333"></div>
     <div>
-      <span class="eyebrow rv">Quem a vai formar</span>
+      <span class="eyebrow rv">Quem é a Rafa Mendonça</span>
       <h2 class="rv">De Foz do Iguaçu para Lisboa. <em>Da sala de casa para um atelier de referência.</em></h2>
       <p class="lead rv">A Rafa começou a fazer unhas aos 13 anos, sem curso e sem recursos. 16 anos depois, construiu um dos ateliers de referência de Lisboa e já formou mais de 144 alunas presencialmente, sempre com o mesmo objetivo: independência financeira através da manicure.</p>
       <div class="facts rv">
@@ -465,6 +514,20 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
         <div><b>16</b><span>anos de ofício</span></div>
       </div>
       <div class="sig rv">Rafa Mendonça<span>Instrutora Master · Especialista em Molde F1</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="who metodo" id="metodo">
+  <div class="wrap">
+    <span class="eyebrow rv">O Método Rafa Mendonça</span>
+    <h2 class="rv">Um método, <em>três técnicas.</em></h2>
+    <p class="lead rv">O Método Rafa Mendonça nasceu de 16 anos de atelier e de milhares de atendimentos. É o passo a passo que a Rafa usa todos os dias e ensina a cada aluna da Academy: da preparação da unha ao Molde F1, em gel e em acrílico.</p>
+    <div class="prog">
+      <div class="p rv"><span>01</span><h3>Manicure Perfeita</h3><ul><li>Preparação da unha e cuticulagem</li><li>Uso do alicate e da broca</li><li>Esmaltação com acabamento limpo</li></ul></div>
+      <div class="p rv" style="--d:.1s"><span>02</span><h3>Molde F1 no Gel</h3><ul><li>Construção em gel no molde</li><li>Forma e simetria</li><li>Durabilidade do trabalho</li></ul></div>
+      <div class="p rv" style="--d:.2s"><span>03</span><h3>Molde F1 no Acrílico</h3><ul><li>A lógica do molde aplicada ao acrílico</li><li>Construção e acabamento</li><li>Dominar as duas técnicas</li></ul></div>
     </div>
   </div>
 </section>
@@ -484,20 +547,6 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
       </ul>
     </div>
     <div class="photo b rv imer"><span class="livebadge"><i></i>Presencial · Lisboa</span><img src="imersao.jpg" alt="Imersão presencial no atelier em Lisboa" loading="lazy" width="1000" height="1333"></div>
-  </div>
-</section>
-
-<!-- MÉTODO -->
-<section class="who metodo" id="metodo">
-  <div class="wrap">
-    <span class="eyebrow rv">O Método Rafa Mendonça</span>
-    <h2 class="rv">Três técnicas, <em>um só método.</em></h2>
-    <p class="lead rv">16 anos de atelier transformados em passo a passo: da preparação da unha ao molde, em gel e em acrílico.</p>
-    <div class="prog">
-      <div class="p rv"><span>01</span><h3>Manicure Perfeita</h3><ul><li>Preparação da unha e cuticulagem</li><li>Uso do alicate e da broca</li><li>Esmaltação com acabamento limpo</li></ul></div>
-      <div class="p rv" style="--d:.1s"><span>02</span><h3>Molde F1 no Gel</h3><ul><li>Construção em gel no molde</li><li>Forma e simetria</li><li>Durabilidade do trabalho</li></ul></div>
-      <div class="p rv" style="--d:.2s"><span>03</span><h3>Molde F1 no Acrílico</h3><ul><li>A lógica do molde aplicada ao acrílico</li><li>Construção e acabamento</li><li>Dominar as duas técnicas</li></ul></div>
-    </div>
   </div>
 </section>
 
