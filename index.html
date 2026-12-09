@@ -505,6 +505,27 @@ footer{border-top:1px solid var(--line);padding:64px 0 0}
 .foot-brand .brand img.logo-full{width:auto;height:44px;border-radius:0}
 .depo-stars a.gl{font-family:"Archivo",sans-serif;font-weight:600;font-size:.72rem;text-transform:uppercase;letter-spacing:.2em;color:var(--text);border-bottom:1px solid var(--red);padding-bottom:2px;transition:color .2s}.depo-stars a.gl:hover{color:var(--red)}
 
+
+/* combo */
+.combo{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:var(--surface2);position:relative}
+.combo::before{content:"";position:absolute;left:-20%;top:-40%;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(232,35,46,.18),transparent 65%);pointer-events:none}
+.combo-main{position:relative;padding:56px 52px;display:flex;flex-direction:column;align-items:flex-start}
+.combo-tag{font-family:'Archivo',sans-serif;font-weight:700;font-size:.66rem;text-transform:uppercase;letter-spacing:.2em;background:var(--red);color:#fff;border-radius:999px;padding:8px 16px}
+.combo-main h3{font-size:clamp(2.1rem,4.2vw,3.2rem);font-weight:900;line-height:1.02;letter-spacing:-.03em;margin:22px 0 16px;text-transform:uppercase}
+.combo-main>p{color:var(--muted);max-width:46ch;margin-bottom:28px}
+.combo-price{display:flex;align-items:flex-end;gap:32px;margin-bottom:32px;flex-wrap:wrap}
+.combo-price small{display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:.62rem;text-transform:uppercase;letter-spacing:.2em;color:var(--muted);margin-bottom:6px}
+.combo-price s{font-family:'Archivo',sans-serif;font-weight:700;font-size:1.9rem;color:var(--muted);text-decoration-color:var(--red);text-decoration-thickness:3px}
+.combo-price strong{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(3.4rem,7vw,5rem);letter-spacing:-.04em;line-height:.9;color:var(--text)}
+.combo-main .combo-alt{margin:22px 0 0;max-width:none;font-size:.84rem;color:var(--muted)}
+.combo-list{list-style:none;position:relative;display:grid;align-content:center;gap:14px;padding:40px 44px 40px 0}
+.combo-list a{display:grid;grid-template-columns:96px 1fr auto;gap:18px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:18px;background:rgba(11,10,9,.55);backdrop-filter:blur(6px);transition:transform .3s ease,border-color .3s ease}
+.combo-list a:hover{transform:translateX(6px);border-color:rgba(232,35,46,.55)}
+.combo-list img{width:96px;height:96px;object-fit:cover;border-radius:12px}
+.combo-list strong{display:block;font-family:'Archivo',sans-serif;font-weight:800;font-size:1.08rem;line-height:1.15;margin-bottom:4px}
+.combo-list span{font-size:.82rem;color:var(--muted);line-height:1.4;display:block}
+.combo-list i{font-style:normal;font-family:'Archivo',sans-serif;font-weight:700;font-size:.9rem;color:var(--muted);text-decoration:line-through;text-decoration-color:var(--red);padding-right:6px}
+@media(max-width:960px){.combo{grid-template-columns:1fr}.combo-main{padding:40px 28px 24px}.combo-list{padding:0 20px 28px}.combo-list a{grid-template-columns:72px 1fr}.combo-list img{width:72px;height:72px}.combo-list i{display:none}}
 /* ===== movimento e efeitos (2026-12) ===== */
 .progress{position:fixed;left:0;right:0;top:0;height:3px;z-index:100;pointer-events:none}
 .progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--red),var(--rose));transform:scaleX(0);transform-origin:left;will-change:transform}
@@ -668,8 +689,8 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Método Rafa Mendonça</span><span>16 anos de experiência</span><span>Imersão em Lisboa</span><span>Manicure Perfeita</span><span>Molde F1 Gel &amp; Acrílico</span>
-    <span>Método Rafa Mendonça</span><span>16 anos de experiência</span><span>Imersão em Lisboa</span><span>Manicure Perfeita</span><span>Molde F1 Gel &amp; Acrílico</span>
+    <span>Método Rafa Mendonça</span><span>16 anos de experiência</span><span>Imersão em Lisboa</span><span>Manicure Perfeita</span><span>Molde F1 Gel &amp; Acrílico</span><span>3 cursos pelo preço de 1</span>
+    <span>Método Rafa Mendonça</span><span>16 anos de experiência</span><span>Imersão em Lisboa</span><span>Manicure Perfeita</span><span>Molde F1 Gel &amp; Acrílico</span><span>3 cursos pelo preço de 1</span>
   </div>
 </div>
 
@@ -677,63 +698,28 @@ src="https://www.facebook.com/tr?id=1138373795077016&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="cursos-head reveal">
       <div>
-        <span class="label">Cursos presenciais</span>
-        <h2>Escolha a formação certa para o seu momento.</h2>
+        <span class="label">Combo especial</span>
+        <h2>Três cursos. Um só preço.</h2>
       </div>
-      <p>Quer esteja a começar do zero ou a subir de nível, cada curso segue o Método Rafa Mendonça — com prática real e acompanhamento próximo.</p>
+      <p>Quer esteja a começar do zero ou a subir de nível, leve as três técnicas do Método Rafa Mendonça — com prática real e acompanhamento próximo.</p>
     </div>
-        <div class="cursos-grid">
-      <article class="curso reveal">
-        <div class="curso-img">
-          <img loading="lazy" decoding="async" src="curso1.jpg" alt="Trabalho de cuticulagem em detalhe">
-          <span class="lvl">Base de excelência</span>
+    <div class="combo reveal">
+      <div class="combo-main">
+        <span class="combo-tag">Preço especial até 31 de dezembro</span>
+        <h3>3 cursos pelo preço de 1.</h3>
+        <p>Manicure, gel e acrílico com a Rafa, na mesma formação presencial em Lisboa. Saia a dominar as três técnicas, com acompanhamento e certificado da Academy.</p>
+        <div class="combo-price">
+          <div class="was"><small>Valor total dos 3 cursos</small><s>741 €</s></div>
+          <div class="now"><small>Leva tudo por apenas</small><strong>247 €</strong></div>
         </div>
-        <div class="curso-body">
-          <h3>Manicure Perfeita</h3>
-          <p>Imagine fazer uma manicure tão perfeita que a cliente não quer ir a mais lado nenhum. É aqui que tudo começa.</p>
-          <ul>
-            <li>Cuticulagem perfeita e segura</li>
-            <li>Esmaltação em gel impecável</li>
-            <li>Preparação e finalização profissional</li>
-          </ul>
-          <p class="curso-next"><span>Investimento</span><strong class="preco">247 €</strong></p>
-          <a class="btn btn-red" href="/manicure-perfeita-presencial/">Ver a próxima turma <span class="arr">→</span></a>
-        </div>
-      </article>
-      <article class="curso reveal">
-        <div class="curso-img">
-          <img loading="lazy" decoding="async" src="curso2.jpg" alt="Aluna a praticar molde F1 no gel">
-          <span class="lvl red">Nível avançado</span>
-        </div>
-        <div class="curso-body">
-          <h3>Molde F1 no Gel</h3>
-          <p>A técnica que faz a sua agenda render mais: menos tempo em mesa, unhas lindas e que duram. A especialidade da Rafa.</p>
-          <ul>
-            <li>Aplicação e estruturação do molde F1</li>
-            <li>Estudos da curvatura e ponto de tensão</li>
-            <li>Formatos: quadrado, bailarina, almond e stiletto</li>
-          </ul>
-          <p class="curso-next"><span>Investimento</span><strong class="preco">247 €</strong></p>
-          <a class="btn btn-red" href="/molde-f1-gel/">Ver a próxima turma <span class="arr">→</span></a>
-        </div>
-      </article>
-      <article class="curso reveal">
-        <div class="curso-img">
-          <img loading="lazy" decoding="async" src="curso3.jpg" alt="Trabalho de unhas em acrílico">
-          <span class="lvl red">Nível avançado</span>
-        </div>
-        <div class="curso-body">
-          <h3>Molde F1 no Acrílico</h3>
-          <p>Unhas em acrílico com acabamento de atelier, que se veem e se pagam. Eleve o seu portefólio e o seu preço.</p>
-          <ul>
-            <li>Controlo do acrílico no molde F1</li>
-            <li>Lixamento manual e com micromotor</li>
-            <li>Manutenção e durabilidade profissional</li>
-          </ul>
-          <p class="curso-next"><span>Investimento</span><strong class="preco">247 €</strong></p>
-          <a class="btn btn-red" href="/molde-f1-acrilico/">Ver a próxima turma <span class="arr">→</span></a>
-        </div>
-      </article>
+        <a class="btn btn-red" href="/turma-janeiro/">Ver a próxima turma <span class="arr">→</span></a>
+        <p class="combo-alt">Prefere fazer só um? Cada curso, em separado, custa 247&nbsp;€.</p>
+      </div>
+      <ul class="combo-list">
+        <li><a href="/manicure-perfeita-presencial/"><img loading="lazy" decoding="async" src="curso1.jpg" alt="Manicure Perfeita"><div><strong>Manicure Perfeita</strong><span>A base de todo o trabalho de excelência</span></div><i>247 €</i></a></li>
+        <li><a href="/molde-f1-gel/"><img loading="lazy" decoding="async" src="curso2.jpg" alt="Molde F1 no Gel"><div><strong>Molde F1 no Gel</strong><span>Menos tempo em mesa, unhas que duram</span></div><i>247 €</i></a></li>
+        <li><a href="/molde-f1-acrilico/"><img loading="lazy" decoding="async" src="curso3.jpg" alt="Molde F1 no Acrílico"><div><strong>Molde F1 no Acrílico</strong><span>Acabamento de atelier em acrílico</span></div><i>247 €</i></a></li>
+      </ul>
     </div>
   </div>
 </section>
